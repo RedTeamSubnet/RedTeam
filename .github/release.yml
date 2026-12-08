@@ -1,20 +1,20 @@
 changelog:
   categories:
-    - title: 💥 Breaking Changes
+    - title: Breaking Changes
       labels:
         - breaking
         - breaking-change
         - breaking-changes
         - major
         - semver-major
-    - title: ✨ Features
+    - title: Features
       labels:
         - feature
         - features
         - enhancement
         - minor
         - semver-minor
-    - title: 🐛 Fixes
+    - title: Fixes
       labels:
         - fix
         - bug
@@ -22,25 +22,25 @@ changelog:
         - bugfix
         - patch
         - semver-patch
-    - title: 📝 Documentation
+    - title: Documentation
       labels:
         - docs
         - documentation
         - readme
         - changelog
         - localizations
-    - title: 🧪 Tests
+    - title: Tests
       labels:
         - test
         - tests
         - testing
-    - title: ⚡️ Performance
+    - title: Performance
       labels:
         - perf
         - performance
         - speed
         - fast
-    - title: 👷 CI/CD
+    - title: CI/CD
       labels:
         - ci
         - cicd
@@ -51,7 +51,7 @@ changelog:
         - pipeline
         - github-actions
         - automation
-    - title: 🎨 Styles
+    - title: Styles
       labels:
         - style
         - styles
@@ -62,13 +62,13 @@ changelog:
         - prettier
         - eslint
         - black
-    - title: 🚑️ Critical Hotfix
+    - title: Critical Hotfix
       labels:
         - hotfix
         - critical
         - urgent
         - emergency
-    - title: 🔒️ Security
+    - title: Security
       labels:
         - secure
         - security
@@ -77,27 +77,27 @@ changelog:
         - hacker
         - bug-bounty
         - bugbounty
-    - title: 📦 Dependencies
+    - title: Dependencies
       labels:
         - dependencies
         - dependency
         - dependabot
         - dependabot-pr
-    - title: 🔨 Scripts
+    - title: Scripts
       labels:
         - script
         - scripts
         - tool
         - tools
-    - title: 🗑️ Deprecations
+    - title: Deprecations
       labels:
         - deprecate
         - deprecated
         - deprecation
-    - title: 🧹 Chores
+    - title: Chores
       labels:
         - chore
         - maintenance
-    - title: 💬 Other
+    - title: Other
       labels:
         - "*"

@@ -3,7 +3,7 @@ title: "NVM - Node.js"
 tags: [nvm, node, node.js, npm, js, javascript, linux, macos]
 ---
 
-# :simple-nvm: Install NVM (Node Version Manager) and Node.js
+# Install NVM (Node Version Manager) and Node.js
 
 **NVM** is a tool for managing multiple versions of **Node.js**. It allows you to install, switch between, and manage different versions of Node.js and NPM (Node Package Manager) easily.
 

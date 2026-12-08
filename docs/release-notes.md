@@ -4,7 +4,7 @@ hide:
   - navigation
 ---
 
-# 📌 Release Notes
+# Release Notes
 
 ## 4.12.1 (2026-12-08)
 
@@ -600,7 +600,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v4.3.1 -->
 
 ## What's Changed
-### 💬 Other
+### Other
 * documentation to clarify and streamline the process for building and publishing a miner solution as a Docker image. by @abdibekbolot in https://github.com/RedTeamSubnet/RedTeam/pull/110
 
 
@@ -611,7 +611,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v4.3.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Update DFP version and reduce reveal interval to 3 hours by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/109
 
 
@@ -638,9 +638,9 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v4.2.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Device Fingerprinter V2 by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/105
-### 📝 Documentation
+### Documentation
 * documentation for the Device Fingerprinter challenge, clarifies requirements and scoring by @abdibekbolot in https://github.com/RedTeamSubnet/RedTeam/pull/106
 
 
@@ -659,9 +659,9 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v4.1.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * New challenge & improve stability by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/104
-### 💬 Other
+### Other
 * chore(deps): update setuptools requirement from <81.0.0,>=70.0.0 to >=70.0.0,<83.0.0 by @dependabot[bot] in https://github.com/RedTeamSubnet/RedTeam/pull/103
 
 
@@ -672,7 +672,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v4.0.1 -->
 
 ## What's Changed
-### 💬 Other
+### Other
 * chore(deps): update pytest requirement from <9.0.0,>=8.0.2 to >=8.0.2,<10.0.0 by @dependabot[bot] in https://github.com/RedTeamSubnet/RedTeam/pull/101
 
 ## New Contributors
@@ -685,7 +685,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v4.0.0 -->
 
 ## What's Changed
-### 💥 Breaking Changes
+### Breaking Changes
 * Refactor: Restructuring & Separation by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/94
 
 
@@ -704,7 +704,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v3.1.1 -->
 
 ## What's Changed
-### 🐛 Fixes
+### Fixes
 * Synchronisation of states by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/92
 
 
@@ -715,7 +715,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v3.1.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Anti-Detect Automation Detection by @abdibekbolot in https://github.com/RedTeamSubnet/RedTeam/pull/90
 
 ## New Contributors
@@ -728,7 +728,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v3.0.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Auto Browser Sniffer & New Subnet Structure for the Challenges by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/87
 
 
@@ -739,7 +739,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.9.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * feat: integrate internal services by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/85
 
 
@@ -782,7 +782,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.8.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Auto Browser Sniffer v4 by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/83
 
 
@@ -801,7 +801,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.6.2 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Reliable State Syncing & Comparison by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/82
 
 
@@ -820,7 +820,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.6.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Update the comparison and anonymize the Docker Hub ID. by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/81
 
 
@@ -831,9 +831,9 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.5.1 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Comparison & DFP Documentation by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/80
-### 💬 Other
+### Other
 * New challenge - dev_fingerprinter_v1 (Device Fingerprinting Challenge) by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/79
 
 
@@ -844,7 +844,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.5.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * New challenge & scoring order by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/77
 * New challenge & scoring order by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/78
 
@@ -856,9 +856,9 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.4.0 -->
 
 ## What's Changed
-### 💥 Breaking Changes
+### Breaking Changes
 * Adding auto browser sniffer v3 by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/76
-### ✨ Features
+### Features
 * testing environment for ab_sniffer_v1 and humanize_behaviour_v4 by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/72
 * Feat/change logic by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/74
 * New Auto-Browser-Sniffer challenge and Core logic update by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/75
@@ -871,10 +871,10 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.3.0 -->
 
 ## What's Changed
-### ✨ Features
-* :zap: new ab_sniffer_v1 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/69
-### 💬 Other
-* ⚡ new ab_sniffer_v1 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/71
+### Features
+* new ab_sniffer_v1 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/69
+### Other
+* new ab_sniffer_v1 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/71
 
 
 **Full Changelog**: https://github.com/RedTeamSubnet/RedTeam/compare/v2.2.0...v2.3.0
@@ -884,10 +884,10 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.2.0 -->
 
 ## What's Changed
-### 💥 Breaking Changes
-* :zap: new hb_v4 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/68
-### ✨ Features
-* ⚡ new hb_v4 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/70
+### Breaking Changes
+* new hb_v4 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/68
+### Features
+* new hb_v4 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/70
 
 
 **Full Changelog**: https://github.com/RedTeamSubnet/RedTeam/compare/v2.1.0...v2.2.0
@@ -897,7 +897,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.1.0 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * Feature/json log formatting by @renesweet24 in https://github.com/RedTeamSubnet/RedTeam/pull/65
 * feat(RT-127): Change weight distribution by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/66
 * Weighting system change by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/67
@@ -912,7 +912,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v2.0.0 -->
 
 ## What's Changed
-### 💬 Other
+### Other
 * Hotfix/commit issues by @haihp02 in https://github.com/RedTeamSubnet/RedTeam/pull/61
 * Add auto-updater functionality for validator. by @ap-choji in https://github.com/RedTeamSubnet/RedTeam/pull/62
 * Migrate to new domain by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/63
@@ -927,7 +927,7 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v1.0.2 -->
 
 ## What's Changed
-### ✨ Features
+### Features
 * feat: threading for forward, set_weight for validators, fix hb_v3 batch, update challenges by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/60
 
 
@@ -938,9 +938,9 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v1.0.1 -->
 
 ## What's Changed
-### ✨ Features
-* 🛠️ Fix: Correct Commit Timestamp Update in Validators by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/59
-### 🐛 Fixes
+### Features
+* Fix: Correct Commit Timestamp Update in Validators by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/59
+### Fixes
 * Bugfix: Validator error on revealing commits by @haihp02 in https://github.com/RedTeamSubnet/RedTeam/pull/58
 
 
@@ -951,17 +951,17 @@ hide:
 <!-- Release notes generated using configuration in .github/release.yml at v1.0.0 -->
 
 ## What's Changed
-### 💥 Breaking Changes
+### Breaking Changes
 * Major Update: New Adversarial Challenges, Enhanced Humanize Behavior v2, and Script Uniqueness System by @ohayek in https://github.com/RedTeamSubnet/RedTeam/pull/47
 * Introducing New Challenge & CICD by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/57
-### ✨ Features
+### Features
 * feat: Add new challenge configuration for 'webui_auto' challenge. by @bybatkhuu in https://github.com/RedTeamSubnet/RedTeam/pull/10
 * Score update hotfix by @haihp02 in https://github.com/RedTeamSubnet/RedTeam/pull/52
-### 🐛 Fixes
+### Fixes
 * Fix miner's state issue and minor bugs in humanize_behaviour_v1 challenge by @bybatkhuu in https://github.com/RedTeamSubnet/RedTeam/pull/33
-### 📝 Documentation
+### Documentation
 * Update GitHub workflows for version bumping and documentation publishing by @bybatkhuu in https://github.com/RedTeamSubnet/RedTeam/pull/44
-### 💬 Other
+### Other
 * Refactor, add  resource limits, emission pool by @vietbeu in https://github.com/RedTeamSubnet/RedTeam/pull/1
 * Update docs by @vietbeu in https://github.com/RedTeamSubnet/RedTeam/pull/2
 * Prevent miner connect internet by @vietbeu in https://github.com/RedTeamSubnet/RedTeam/pull/4

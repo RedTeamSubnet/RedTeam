@@ -7,14 +7,14 @@ tags:
   - pat
 ---
 
-# 🐳 Docker Hub Registry & PAT
+# Docker Hub Registry & PAT
 
 !!! note ""
     Need to install Docker first? See the [Docker installation guide](../../manuals/installation/docker.md).
 
 ---
 
-## 🔑 One Username Policy
+## One Username Policy
 
 Your `active_commit.yaml` must reference images from a **single Docker Hub username**. All image entries follow this format:
 
@@ -34,7 +34,7 @@ For example:
 
 ---
 
-## 🔒 Private Repository
+## Private Repository
 
 Your Docker Hub repository should be set to **private**. Public repositories expose your solution to other participants.
 
@@ -56,7 +56,7 @@ Your Docker Hub repository should be set to **private**. Public repositories exp
 
 ---
 
-## 🎫 Generating a Personal Access Token (PAT)
+## Generating a Personal Access Token (PAT)
 
 A PAT is a secure alternative to your Docker Hub password. It can be scoped to specific permissions and revoked at any time.
 
@@ -111,7 +111,7 @@ Login Succeeded
 
 ---
 
-## 📝 Using the PAT in Your Miner
+## Using the PAT in Your Miner
 
 After generating your PAT, paste it into the `personal_access_token.txt` file:
 
@@ -128,7 +128,7 @@ nano ./volumes/configs/agent-miner/personal_access_token.txt
 
 ---
 
-## 🛠 Managing Your Tokens
+## Managing Your Tokens
 
 You can manage all your tokens from the [security settings page](https://hub.docker.com/settings/security).
 
@@ -141,7 +141,7 @@ You can manage all your tokens from the [security settings page](https://hub.doc
 
 ---
 
-## ❓ Troubleshooting
+## Troubleshooting
 
 ??? question "Authentication failed during image pull"
     - Double-check that the PAT in `personal_access_token.txt` is correct and hasn't been revoked.

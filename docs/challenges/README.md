@@ -2,7 +2,7 @@
 title: Challenges
 ---
 
-# ❓ Challenges
+# Challenges
 
 ## Overview
 

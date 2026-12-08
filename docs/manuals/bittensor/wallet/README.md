@@ -2,11 +2,11 @@
 title: "Bittensor Wallet"
 ---
 
-# :fontawesome-solid-wallet: Bittensor Wallet
+# Bittensor Wallet
 
 This guide walks you through the process of setting up a Bittensor wallet, which is essential for participating in the Bittensor network.
 
-## 🌐 Official pages
+## Official pages
 
 Before you begin, we recommend you read through the Bittensor official documentation pages to understand the concepts and functionalities of Bittensor wallets:
 
@@ -21,14 +21,14 @@ Before you begin, we recommend you read through the Bittensor official documenta
 - Staker's Guide to BTCLI: <https://docs.learnbittensor.org/staking-and-delegation/stakers-btcli-guide>
 - BTCLI reference: <https://docs.learnbittensor.org/btcli>
 
-## 🧊 Coldkey vs. 🔥 Hotkey
+## Coldkey vs. Hotkey
 
 To participate in the Bittensor network, you need two types of wallets: **coldkey** and **hotkey**.
 
 - **Coldkey**: This is a secure, offline wallet used to hold TAO tokens and make important administrative decisions. Think of it as your "savings account."
 - **Hotkey**: A wallet used for day-to-day operations like mining. This is more like your "checking account," used for frequent transactions but not for storing large amounts of TAO.
 
-## 🚀 Next steps
+## Next steps
 
 - [Create Your Wallet](./create.md)
 - [Fund Your Wallet](./fund.md)

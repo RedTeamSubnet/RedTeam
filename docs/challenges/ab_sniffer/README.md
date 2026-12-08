@@ -64,6 +64,6 @@ Place your detection module files in this directory before building your commit:
 - [Challenge Repository](https://github.com/RedTeamSubnet/ab-sniffer/)
 - [Miner Repository](https://github.com/RedTeamSubnet/miner/)
 
-## 📑 References
+## References
 
 - Docker - <https://docs.docker.com>
