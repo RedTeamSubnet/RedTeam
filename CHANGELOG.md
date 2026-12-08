@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.12.1 (2026-12-08)
+
+## Improvements
+- remove bex_tracer challenge and update active challenges configuration (@aliyuldashev)
+
+## Other Changes
+- update the documentation of ada challenge (@aliyuldashev)
+
 ## 4.12.0 (2026-11-27)
 
 ## Improvements
