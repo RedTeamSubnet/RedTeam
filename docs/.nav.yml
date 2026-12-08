@@ -7,7 +7,3 @@ nav:
   - Manuals: manuals/
   - release-notes.md
   - About: about/
-
-exclude_docs: |
-  dev/
-  diagrams/

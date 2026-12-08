@@ -3,6 +3,9 @@ site_description: "The RedTeam subnet by Innerworks is a decentralized platform 
 site_url: https://docs.theredteam.io
 repo_name: RedTeamSubnet/RedTeam
 repo_url: https://github.com/RedTeamSubnet/RedTeam
+exclude_docs: |
+  dev/
+  diagrams/
 extra_css:
   - assets/css/extra.css
 theme:
