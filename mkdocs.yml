@@ -3,14 +3,16 @@ site_description: "The RedTeam subnet by Innerworks is a decentralized platform 
 site_url: https://docs.theredteam.io
 repo_name: RedTeamSubnet/RedTeam
 repo_url: https://github.com/RedTeamSubnet/RedTeam
+exclude_docs: |
+  dev/
+  diagrams/
 extra_css:
   - assets/css/extra.css
 theme:
   name: material
   language: en
-  font:
-    text: Roboto
-    code: Roboto Mono
+  # Fonts are loaded in extra.css with the brand's exact weights.
+  font: false
   logo: assets/images/logo.light.svg
   favicon: assets/images/logo.dark.svg
   icon:
@@ -21,6 +23,7 @@ theme:
     - navigation.tabs
     - navigation.top
     - navigation.footer
+    - navigation.path
     - navigation.sections
     # - navigation.tabs.sticky
     # - navigation.expand
@@ -31,23 +34,21 @@ theme:
     - search.highlight
     - content.code.copy
     - content.code.annotate
+  # Brand kit is dark-first ("crimson on black"): dark is listed first so it is
+  # the default regardless of OS preference; light mode uses the paper surface.
   palette:
-    - media: "(prefers-color-scheme)"
-      toggle:
-        icon: material/brightness-auto
-        name: Switch to light mode
-    - media: "(prefers-color-scheme: light)"
-      scheme: redteam
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: red
-      accent: red
+    - scheme: slate
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
 markdown_extensions:
   - abbr
   - admonition

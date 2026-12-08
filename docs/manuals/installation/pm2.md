@@ -3,7 +3,7 @@ title: "PM2 (Process Manager)"
 tags: [pm2, process-manager, node]
 ---
 
-# :simple-pm2: Install PM2 (Process Manager 2)
+# Install PM2 (Process Manager 2)
 
 **PM2** is a process manager tool based on Node.js, designed to manage and keep applications running in the background. It is particularly useful for Node.js applications but can also be used with other types of applications. PM2 provides features such as process monitoring, log management, and automatic restarts on failure or code changes.
 
@@ -40,7 +40,6 @@ pm2 ping
 pm2 -v
 ```
 
-👍 ✨
 
 INSTALLATION COMPLETE
 

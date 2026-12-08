@@ -3,7 +3,7 @@ title: "Register on Subnet"
 tags: [registration, subnet]
 ---
 
-# 📝 Register on RedTeam Subnet 61
+# Register on RedTeam Subnet 61
 
 ## Prerequisites
 

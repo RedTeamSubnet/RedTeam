@@ -2,7 +2,7 @@
 title: Miner
 ---
 
-# ⛏ Miner
+# Miner
 
 Miners solve security challenges on RedTeam Subnet and earn TAO rewards based on solution quality and accuracy.
 

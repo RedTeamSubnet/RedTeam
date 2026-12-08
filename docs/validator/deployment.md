@@ -37,7 +37,7 @@ Docker Compose is the recommended method for production deployments. It provides
 
 ---
 
-## ⚡ PM2 Process Manager (Not Recommended)
+## PM2 Process Manager (Not Recommended)
 
 PM2 is suitable for development, testing, or when you need direct access to the Python environment with custom configurations.
 
@@ -69,9 +69,9 @@ pm2 start pm2-process.json
 | --------- | ---------------- | ----- |
 | Recommended for | Production | Development/Custom |
 | Setup Complexity | Simple | Moderate |
-| Isolation | ✅ Yes | ❌ No |
-| Auto-Update | ✅ Yes | ❌ No |
-| Auto-restart | ✅ Yes | ✅ Yes |
-| Log Management | ✅ Automatic | Manual |
-| Monitoring | ✅ Built-in | ✅ PM2 native |
-| Resource Limits | ✅ Yes | Limited |
+| Isolation | Yes | No |
+| Auto-Update | Yes | No |
+| Auto-restart | Yes | Yes |
+| Log Management | Automatic | Manual |
+| Monitoring | Built-in | PM2 native |
+| Resource Limits | Yes | Limited |

@@ -2,7 +2,7 @@
 title: Validator
 ---
 
-# 🛡️ Validator
+# Validator
 
 **Validator node repository**: <https://github.com/RedTeamSubnet/validator>
 
@@ -40,10 +40,10 @@ Validators are essential participants in the RedTeam Subnet that:
 
 Before you begin, ensure you have:
 
-- ✅ A registered Bittensor wallet with sufficient TAO staked
-- ✅ Validator wallet registered on the RedTeam subnet [Check [btcli instaructions](../manuals/bittensor/wallet/README.md)]
-- ✅ A system meeting the [minimum requirements](#minimum-system-requirements)
-- ✅ Basic knowledge of Docker or PM2 process management
+- A registered Bittensor wallet with sufficient TAO staked
+- Validator wallet registered on the RedTeam subnet [Check [btcli instaructions](../manuals/bittensor/wallet/README.md)]
+- A system meeting the [minimum requirements](#minimum-system-requirements)
+- Basic knowledge of Docker or PM2 process management
 
 ---
 
