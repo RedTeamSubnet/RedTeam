@@ -1,11 +1,19 @@
 /*
  * RedTeam brand layer for the Zensical (modern) theme.
- * Source of truth: redteam-portal/static/brand-guide (§05 Color, §13 Page recipes → Docs).
+ * Source of truth: redteam-portal/static/brand-guide and theredteam.io/site
+ * (fonts, weights and OpenType features are copied from the live site).
  * Sizes are in px because the brand spec is in px and the theme's rem base
  * changes at large breakpoints.
  */
 
+/* Same request as theredteam.io; the theme's own loader would fetch 300/700
+   instead of the brand's 600. */
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
 :root {
+	--md-text-font: "Inter Tight";
+	--md-code-font: "JetBrains Mono";
+
 	--rt-canvas: #000000;
 	--rt-elevated: #0A0A0B;
 	--rt-sunken: #06060A;
@@ -151,12 +159,12 @@
 .md-nav__title .md-logo {
 	align-items: center;
 	justify-content: center;
-	width: 32px;
-	height: 32px;
-	padding: 6px;
+	width: 28px;
+	height: 28px;
+	padding: 5px;
 	margin-inline: 8px 12px;
 	background-color: var(--rt-crimson-600);
-	border-radius: 7px;
+	border-radius: 5px;
 }
 
 .md-header .md-logo img,
@@ -166,8 +174,9 @@
 }
 
 .md-header__title {
+	font-size: 22px;
 	font-weight: 600;
-	letter-spacing: -0.02em;
+	letter-spacing: -0.025em;
 	color: var(--rt-heading);
 }
 
@@ -194,7 +203,10 @@
 }
 
 .md-tabs__link {
-	font-size: 14px;
+	font-family: var(--md-code-font-family);
+	font-size: 12px;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
 	color: var(--md-default-fg-color--light);
 }
 
@@ -213,7 +225,7 @@
 	font-family: var(--md-code-font-family);
 	font-size: 10px;
 	font-weight: 400;
-	letter-spacing: 0.16em;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 	color: var(--rt-label);
 }
@@ -344,6 +356,10 @@
 
 /* ---------- Type ---------- */
 
+body {
+	font-feature-settings: "cv11", "ss01";
+}
+
 .md-typeset {
 	font-size: 16px;
 	line-height: 1.65;
@@ -437,7 +453,7 @@
 	font-family: var(--md-code-font-family);
 	font-size: 10px;
 	font-weight: 400;
-	letter-spacing: 0.14em;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 	color: var(--rt-label);
 	background-color: var(--rt-well);
@@ -460,7 +476,7 @@
 	padding: 8px 16px;
 	font-family: var(--md-code-font-family);
 	font-size: 10px;
-	letter-spacing: 0.14em;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 	color: var(--rt-label);
 	background-color: var(--rt-well);
@@ -493,7 +509,7 @@
 	font-family: var(--md-code-font-family);
 	font-size: 10px;
 	font-weight: 400;
-	letter-spacing: 0.14em;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 	color: var(--md-default-fg-color--light);
 	background-color: transparent;
@@ -526,7 +542,7 @@
 	font-family: var(--md-code-font-family);
 	font-size: 10px;
 	font-weight: 400;
-	letter-spacing: 0.16em;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 	color: var(--rt-signal);
 	background: none;
@@ -584,7 +600,7 @@
 	font-family: var(--md-code-font-family);
 	font-size: 10px;
 	font-weight: 400;
-	letter-spacing: 0.14em;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 	color: var(--rt-label);
 	border-bottom: 1px solid var(--rt-hairline);
@@ -687,7 +703,7 @@
 	margin: 0 0 16px;
 	font-family: var(--md-code-font-family);
 	font-size: 11px;
-	letter-spacing: 0.16em;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 	color: var(--rt-label);
 }

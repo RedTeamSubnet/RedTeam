@@ -11,9 +11,8 @@ extra_css:
 theme:
   name: material
   language: en
-  font:
-    text: Inter Tight
-    code: JetBrains Mono
+  # Fonts are loaded in extra.css with the brand's exact weights.
+  font: false
   logo: assets/images/logo.light.svg
   favicon: assets/images/logo.dark.svg
   icon:
