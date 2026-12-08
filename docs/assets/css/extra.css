@@ -1,17 +1,893 @@
-[data-md-color-scheme="redteam"] {
-	--md-primary-fg-color:        #CB1E40;
-	--md-primary-fg-color--light: #CB1E40;
-	--md-primary-fg-color--dark:  #CB1E40;
+/*
+ * RedTeam brand layer for the Zensical (modern) theme.
+ * Source of truth: redteam-portal/static/brand-guide (§05 Color, §13 Page recipes → Docs).
+ * Sizes are in px because the brand spec is in px and the theme's rem base
+ * changes at large breakpoints.
+ */
 
-	--md-accent-fg-color: #CB1E40;
-	--md-typeset-a-color: #CB1E40;
+:root {
+	--rt-canvas: #000000;
+	--rt-elevated: #0A0A0B;
+	--rt-sunken: #06060A;
+	--rt-border-subtle: #1A1A22;
+	--rt-border-strong: #2A2A35;
+
+	--rt-text-primary: #FFFFFF;
+	--rt-text-secondary: #A8A8B3;
+	--rt-text-muted: #5C5C68;
+
+	--rt-crimson-500: #E63950;
+	--rt-crimson-600: #D11A2A;
+	--rt-crimson-700: #A0101F;
+	--rt-crimson-900: #1F0306;
+
+	--rt-green: #7AC979;
+	--rt-amber: #F5A623;
+	--rt-blue: #B4DCFF;
+
+	--rt-paper: #F5F2EC;
+	--rt-paper-muted: #E8E2D5;
+	--rt-ink: #0A0A0B;
+	--rt-ink-body: #2C2C32;
 }
 
-[data-md-color-scheme="slate"] {
-	--md-primary-fg-color:        #CB1E40;
-	--md-primary-fg-color--light: #CB1E40;
-	--md-primary-fg-color--dark:  #CB1E40;
+/* ---------- Schemes ---------- */
 
-	--md-accent-fg-color: #CB1E40;
-	--md-typeset-a-color: #CB1E40;
+[data-md-color-scheme="slate"] {
+	--md-default-bg-color: var(--rt-canvas);
+	--md-default-bg-color--light: rgba(0, 0, 0, 0.72);
+	--md-default-fg-color: var(--rt-text-secondary);
+	--md-default-fg-color--light: var(--rt-text-secondary);
+	--md-default-fg-color--lighter: var(--rt-text-muted);
+	--md-default-fg-color--lightest: var(--rt-border-subtle);
+
+	--md-primary-fg-color: var(--rt-crimson-600);
+	--md-primary-fg-color--light: var(--rt-crimson-500);
+	--md-primary-fg-color--dark: var(--rt-crimson-700);
+	--md-primary-bg-color: var(--rt-text-primary);
+	--md-accent-fg-color: var(--rt-text-primary);
+	--md-accent-fg-color--transparent: rgba(230, 57, 80, 0.1);
+
+	--md-typeset-color: var(--rt-text-secondary);
+	--md-typeset-a-color: var(--rt-crimson-500);
+	--md-typeset-table-color: var(--rt-border-subtle);
+	--md-typeset-table-color--light: var(--rt-elevated);
+
+	--md-code-bg-color: var(--rt-sunken);
+	--md-code-fg-color: #D4D4DC;
+	--md-inline-code-bg: rgba(255, 255, 255, 0.06);
+
+	--md-footer-bg-color: var(--rt-canvas);
+	--md-footer-bg-color--dark: var(--rt-canvas);
+
+	--rt-heading: var(--rt-text-primary);
+	--rt-label: var(--rt-text-secondary);
+
+	/* Brand rule "no rainbow": crimson + greys. Comments use a lighter grey than
+	   --text-muted so they keep 4.5:1 on the sunken well. */
+	--md-code-hl-keyword-color: var(--rt-crimson-500);
+	--md-code-hl-number-color: var(--rt-crimson-500);
+	--md-code-hl-constant-color: var(--rt-crimson-500);
+	--md-code-hl-special-color: var(--rt-crimson-500);
+	--md-code-hl-string-color: var(--rt-text-primary);
+	--md-code-hl-function-color: var(--rt-text-primary);
+	--md-code-hl-name-color: #D4D4DC;
+	--md-code-hl-variable-color: #D4D4DC;
+	--md-code-hl-operator-color: var(--rt-text-secondary);
+	--md-code-hl-punctuation-color: var(--rt-text-secondary);
+	--md-code-hl-generic-color: var(--rt-text-secondary);
+	--md-code-hl-comment-color: #8A8A96;
+	--rt-link-hover: var(--rt-text-primary);
+	--rt-well: var(--rt-sunken);
+	--rt-hairline: var(--rt-border-subtle);
+}
+
+[data-md-color-scheme="default"] {
+	--md-default-bg-color: var(--rt-paper);
+	--md-default-bg-color--light: rgba(245, 242, 236, 0.85);
+	--md-default-fg-color: var(--rt-ink-body);
+	--md-default-fg-color--light: var(--rt-ink-body);
+	--md-default-fg-color--lighter: #6E6E78;
+	--md-default-fg-color--lightest: rgba(0, 0, 0, 0.08);
+
+	--md-primary-fg-color: var(--rt-crimson-600);
+	--md-primary-fg-color--light: var(--rt-crimson-500);
+	--md-primary-fg-color--dark: var(--rt-crimson-700);
+	--md-primary-bg-color: var(--rt-ink);
+	--md-accent-fg-color: var(--rt-ink);
+	--md-accent-fg-color--transparent: rgba(209, 26, 42, 0.08);
+
+	--md-typeset-color: var(--rt-ink-body);
+	/* crimson-500 is under 4.5:1 on paper; crimson-600 passes. */
+	--md-typeset-a-color: var(--rt-crimson-600);
+	--md-typeset-table-color: rgba(0, 0, 0, 0.08);
+	--md-typeset-table-color--light: var(--rt-paper-muted);
+
+	--md-code-bg-color: var(--rt-paper-muted);
+	--md-code-fg-color: var(--rt-ink);
+	--md-inline-code-bg: rgba(0, 0, 0, 0.06);
+
+	--md-footer-bg-color: var(--rt-paper);
+	--md-footer-bg-color--dark: var(--rt-paper);
+
+	--rt-heading: var(--rt-ink);
+	--rt-label: #4A4A55;
+
+	--md-code-hl-keyword-color: var(--rt-crimson-700);
+	--md-code-hl-number-color: var(--rt-crimson-700);
+	--md-code-hl-constant-color: var(--rt-crimson-700);
+	--md-code-hl-special-color: var(--rt-crimson-700);
+	--md-code-hl-string-color: var(--rt-ink);
+	--md-code-hl-function-color: var(--rt-ink);
+	--md-code-hl-name-color: var(--rt-ink-body);
+	--md-code-hl-variable-color: var(--rt-ink-body);
+	--md-code-hl-operator-color: var(--rt-ink-body);
+	--md-code-hl-punctuation-color: var(--rt-ink-body);
+	--md-code-hl-generic-color: var(--rt-ink-body);
+	--md-code-hl-comment-color: #5C5C68;
+	--rt-link-hover: var(--rt-ink);
+	--rt-well: var(--rt-paper-muted);
+	--rt-hairline: rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Chrome ---------- */
+
+.md-header {
+	background-color: var(--md-default-bg-color);
+	box-shadow: 0 1px 0 var(--rt-hairline);
+	-webkit-backdrop-filter: none;
+	backdrop-filter: none;
+}
+
+/* Logo mark sits on a crimson tile, as in every brand-guide header. The
+   theme hides the header logo below 76.25em, so only force it visible above. */
+@media screen and (min-width: 76.25em) {
+	.md-header .md-logo {
+		display: inline-flex;
+	}
+}
+
+.md-header .md-logo,
+.md-nav__title .md-logo {
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	padding: 6px;
+	margin-inline: 8px 12px;
+	background-color: var(--rt-crimson-600);
+	border-radius: 7px;
+}
+
+.md-header .md-logo img,
+.md-nav__title .md-logo img {
+	width: 100%;
+	height: 100%;
+}
+
+.md-header__title {
+	font-weight: 600;
+	letter-spacing: -0.02em;
+	color: var(--rt-heading);
+}
+
+.md-search__button {
+	border: 1px solid var(--rt-hairline);
+	border-radius: 8px;
+	background-color: var(--rt-well);
+	color: var(--md-default-fg-color--light);
+	transition: border-color 150ms;
+}
+
+.md-search__button:hover,
+.md-search__button:focus {
+	background-color: var(--rt-well);
+	border-color: var(--md-default-fg-color--lighter);
+}
+
+.md-search__button::after {
+	font-family: var(--md-code-font-family);
+	font-size: 10px;
+	letter-spacing: 0.08em;
+	background-color: transparent;
+	border: 1px solid var(--rt-hairline);
+}
+
+.md-tabs__link {
+	font-size: 14px;
+	color: var(--md-default-fg-color--light);
+}
+
+.md-tabs__link:hover,
+.md-tabs__item--active .md-tabs__link {
+	color: var(--rt-heading);
+}
+
+.md-tabs__item--active {
+	box-shadow: inset 0 -2px 0 var(--md-primary-fg-color);
+}
+
+/* Mono caps eyebrow, only for the breadcrumb above the title (brand live
+   sample: "MINER DOCS · SUBMISSIONS"). */
+.md-path {
+	font-family: var(--md-code-font-family);
+	font-size: 10px;
+	font-weight: 400;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--rt-label);
+}
+
+.md-path__list::before {
+	content: "";
+	width: 6px;
+	height: 6px;
+	margin-right: 10px;
+	border-radius: 50%;
+	background-color: var(--rt-crimson-500);
+}
+
+.md-path__link {
+	color: var(--rt-label);
+}
+
+.md-path__item:not(:first-child)::before {
+	mask-image: none;
+	-webkit-mask-image: none;
+	content: "·";
+	width: auto;
+	height: auto;
+	background: none;
+	color: var(--rt-label);
+}
+
+/* Primary nav: square rows; the active page gets a 2px crimson rail on top of
+   the theme's accent wash (--md-accent-fg-color--transparent, set above). */
+.md-sidebar--primary .md-nav__link {
+	font-size: 14px;
+	color: var(--md-default-fg-color--light);
+	border-radius: 0;
+}
+
+.md-sidebar--primary .md-nav__link:hover {
+	color: var(--rt-heading);
+	background-color: transparent;
+}
+
+.md-sidebar--primary .md-nav__item--section > .md-nav__link,
+.md-sidebar--primary .md-nav__item--section > .md-nav__link .md-nav__link,
+.md-nav--secondary > .md-nav__title {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--rt-heading);
+}
+
+.md-sidebar--primary .md-nav__item--section > .md-nav__link {
+	margin-top: 16px;
+}
+
+.md-sidebar--primary .md-nav__link--active {
+	color: var(--rt-heading);
+	box-shadow: inset 2px 0 0 var(--md-primary-fg-color);
+}
+
+/* "On this page" rail: hairline track, crimson marks the current section. */
+.md-nav--secondary .md-nav__list {
+	border-left: 1px solid var(--rt-hairline);
+}
+
+.md-nav--secondary .md-nav__link {
+	margin: 0;
+	padding-block: 5px;
+	font-size: 13px;
+	color: var(--md-default-fg-color--light);
+	border-radius: 0;
+}
+
+.md-nav--secondary .md-nav__link:hover {
+	color: var(--rt-heading);
+	background-color: transparent;
+}
+
+.md-nav--secondary .md-nav__link--active {
+	color: var(--md-typeset-a-color);
+	box-shadow: inset 1px 0 0 var(--md-typeset-a-color);
+	margin-left: -1px;
+	background-color: transparent;
+}
+
+/* Prev / next as bordered tiles. */
+.md-footer__link {
+	padding: 14px 18px;
+	border: 1px solid var(--rt-hairline);
+	border-radius: 8px;
+	transition: border-color 150ms;
+}
+
+.md-footer__link:hover {
+	border-color: var(--md-primary-fg-color);
+	opacity: 1;
+}
+
+.md-footer__title .md-ellipsis {
+	color: var(--rt-heading);
+}
+
+/* Theme paints the meta bar with fg--lightest (a blue-grey here). */
+.md-footer-meta {
+	background-color: var(--md-default-bg-color);
+	border-top: 1px solid var(--rt-hairline);
+}
+
+::selection {
+	background-color: rgba(230, 57, 80, 0.3);
+}
+
+/* Docs recipe: left nav 260px, right rail 200px, article 720px. */
+@media screen and (min-width: 76.25em) {
+	.md-grid {
+		max-width: 1320px;
+	}
+
+	.md-sidebar--primary {
+		width: 260px;
+	}
+
+	.md-sidebar--secondary {
+		width: 200px;
+	}
+}
+
+.md-content__inner {
+	max-width: 720px;
+}
+
+/* ---------- Type ---------- */
+
+.md-typeset {
+	font-size: 16px;
+	line-height: 1.65;
+	letter-spacing: normal;
+	color: var(--md-typeset-color);
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+	font-weight: 500;
+	color: var(--rt-heading);
+}
+
+.md-typeset h1 {
+	margin-top: 12px;
+	font-size: 40px;
+	line-height: 1.06;
+	letter-spacing: -0.025em;
+}
+
+.md-typeset h2 {
+	margin-top: 56px;
+	font-size: 28px;
+	line-height: 1.14;
+	letter-spacing: -0.018em;
+}
+
+.md-typeset h3 {
+	margin-top: 32px;
+	font-size: 20px;
+	line-height: 1.25;
+	letter-spacing: -0.005em;
+}
+
+.md-typeset p {
+	margin-block: 1em;
+}
+
+.md-typeset strong {
+	font-weight: 600;
+}
+
+.md-typeset a {
+	text-decoration: none;
+}
+
+.md-typeset a:hover,
+.md-typeset a:focus {
+	color: var(--rt-link-hover);
+}
+
+/* External links carry ↗ (brand rule). Scoped to article content so footer
+   icons are untouched; image links and our own properties are excluded. */
+.md-content .md-typeset a[href^="http"]:not([href*="theredteam.io"]):not(:has(img))::after {
+	content: "\00a0↗";
+}
+
+/* ---------- Focus (accessibility floor) ---------- */
+
+:focus-visible,
+.md-typeset a:focus-visible,
+.md-nav__link.focus-visible,
+.md-tabs__link:focus-visible {
+	outline: 2px solid var(--rt-crimson-500);
+	outline-offset: 2px;
+}
+
+/* ---------- Code ---------- */
+
+.md-typeset code {
+	font-size: 0.9em;
+	padding: 2px 6px;
+	border-radius: 4px;
+	background-color: var(--md-inline-code-bg);
+}
+
+.md-typeset pre > code {
+	font-size: 13px;
+	line-height: 1.65;
+	background-color: var(--rt-well);
+	border: 1px solid var(--rt-hairline);
+	border-radius: 8px;
+}
+
+/* Filename eyebrow from ```lang title="file" */
+.md-typeset .highlight span.filename {
+	display: block;
+	padding: 8px 16px;
+	font-family: var(--md-code-font-family);
+	font-size: 10px;
+	font-weight: 400;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--rt-label);
+	background-color: var(--rt-well);
+	border: 1px solid var(--rt-hairline);
+	border-bottom: none;
+	border-radius: 8px 8px 0 0;
+}
+
+.md-typeset .highlight span.filename + pre > code {
+	border-top-left-radius: 0;
+	border-top-right-radius: 0;
+}
+
+/* No filename given: show the language as the eyebrow instead (brand allows
+   "filename or language"). Pygments puts `language-<x>` on the wrapper; only
+   languages used in these docs are mapped. Plain text gets no label. */
+.md-typeset .highlight:is(.language-sh, .language-bash, .language-json, .language-yaml,
+	.language-python, .language-js, .language-javascript, .language-http, .language-sql):not(:has(> .filename))::before {
+	display: block;
+	padding: 8px 16px;
+	font-family: var(--md-code-font-family);
+	font-size: 10px;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--rt-label);
+	background-color: var(--rt-well);
+	border: 1px solid var(--rt-hairline);
+	border-bottom: none;
+	border-radius: 8px 8px 0 0;
+}
+
+.md-typeset .highlight:is(.language-sh, .language-bash)::before { content: "Shell"; }
+.md-typeset .highlight.language-json::before { content: "JSON"; }
+.md-typeset .highlight.language-yaml::before { content: "YAML"; }
+.md-typeset .highlight.language-python::before { content: "Python"; }
+.md-typeset .highlight:is(.language-js, .language-javascript)::before { content: "JavaScript"; }
+.md-typeset .highlight.language-http::before { content: "HTTP"; }
+.md-typeset .highlight.language-sql::before { content: "SQL"; }
+
+.md-typeset .highlight:is(.language-sh, .language-bash, .language-json, .language-yaml,
+	.language-python, .language-js, .language-javascript, .language-http, .language-sql):not(:has(> .filename)) pre {
+	margin-top: 0;
+}
+
+.md-typeset .highlight:is(.language-sh, .language-bash, .language-json, .language-yaml,
+	.language-python, .language-js, .language-javascript, .language-http, .language-sql):not(:has(> .filename)) pre > code {
+	border-top-left-radius: 0;
+	border-top-right-radius: 0;
+}
+
+/* Tags (rendered at the end of the article by Zensical). */
+.md-typeset .md-tag {
+	font-family: var(--md-code-font-family);
+	font-size: 10px;
+	font-weight: 400;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--md-default-fg-color--light);
+	background-color: transparent;
+	border: 1px solid var(--rt-hairline);
+	border-radius: 4px;
+}
+
+/* ---------- Callouts ---------- */
+/* 1px border in the signal colour, 6% tint, mono caps label, no icons.
+   `.md-content` lifts specificity above the theme's per-type rules
+   (e.g. `.md-typeset .admonition.danger`) and its `[dir=ltr]` padding. */
+
+.md-content .md-typeset .admonition,
+.md-content .md-typeset details {
+	--rt-signal: var(--rt-blue);
+	--rt-signal-tint: rgba(180, 220, 255, 0.06);
+	padding: 14px 18px;
+	font-size: 14px;
+	line-height: 1.55;
+	color: var(--md-typeset-color);
+	background-color: var(--rt-signal-tint);
+	border: 1px solid color-mix(in srgb, var(--rt-signal) 40%, transparent);
+	border-radius: 8px;
+	box-shadow: none;
+}
+
+.md-content .md-typeset :is(.admonition-title, summary) {
+	margin: 0 0 6px;
+	padding: 0;
+	font-family: var(--md-code-font-family);
+	font-size: 10px;
+	font-weight: 400;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--rt-signal);
+	background: none;
+	border: none;
+}
+
+.md-content .md-typeset details:not([open]) > summary {
+	margin-bottom: 0;
+}
+
+.md-typeset :is(.admonition-title, summary)::before {
+	display: none;
+}
+
+/* Keep the expand chevron for collapsibles; it is a control, not decoration. */
+.md-content .md-typeset summary {
+	padding-right: 24px;
+}
+
+.md-typeset :is(.admonition, details) > :last-child {
+	margin-bottom: 0;
+}
+
+.md-typeset :is(.admonition, details):is(.tip, .hint, .success, .check, .done) {
+	--rt-signal: var(--rt-green);
+	--rt-signal-tint: rgba(122, 201, 121, 0.06);
+}
+
+.md-typeset :is(.admonition, details):is(.warning, .caution, .attention, .important, .bug) {
+	--rt-signal: var(--rt-amber);
+	--rt-signal-tint: rgba(245, 166, 35, 0.06);
+}
+
+.md-typeset :is(.admonition, details):is(.danger, .error, .failure, .fail, .missing) {
+	--rt-signal: var(--rt-crimson-500);
+	--rt-signal-tint: rgba(230, 57, 80, 0.06);
+}
+
+/* Signal colours are tuned for ink; on paper the labels need ink text to
+   reach 4.5:1, so the border alone carries the signal. */
+[data-md-color-scheme="default"] .md-typeset :is(.admonition-title, summary) {
+	color: var(--rt-ink);
+}
+
+/* ---------- Tables ---------- */
+
+.md-typeset table:not([class]) {
+	font-size: 14px;
+	background-color: transparent;
+	border: none;
+	border-radius: 0;
+}
+
+.md-typeset table:not([class]) th {
+	font-family: var(--md-code-font-family);
+	font-size: 10px;
+	font-weight: 400;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--rt-label);
+	border-bottom: 1px solid var(--rt-hairline);
+}
+
+.md-typeset table:not([class]) td {
+	border-top: 1px solid var(--rt-hairline);
+	font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Version selector (mike) ---------- */
+/* Mono label next to the wordmark, like "BRAND GUIDE · V1.1" in the guide. */
+
+.md-version__current {
+	font-family: var(--md-code-font-family);
+	font-size: 11px;
+	letter-spacing: 0.12em;
+	color: var(--md-default-fg-color--light);
+}
+
+.md-version__list {
+	background-color: var(--rt-well);
+	border: 1px solid var(--rt-hairline);
+	border-radius: 8px;
+}
+
+.md-version__link {
+	font-family: var(--md-code-font-family);
+	font-size: 12px;
+}
+
+/* ---------- Buttons ---------- */
+
+.md-typeset .md-button {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 20px;
+	margin: 0 8px 8px 0;
+	font-size: 15px;
+	font-weight: 500;
+	color: var(--rt-heading);
+	background-color: transparent;
+	border: 1px solid var(--md-default-fg-color--lighter);
+	border-radius: 8px;
+	transition: border-color 150ms, background-color 150ms, color 150ms;
+}
+
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus-visible {
+	color: var(--rt-heading);
+	background-color: transparent;
+	border-color: var(--rt-heading);
+}
+
+.md-typeset .md-button--primary {
+	color: #FFFFFF;
+	background-color: var(--rt-crimson-600);
+	border-color: var(--rt-crimson-600);
+}
+
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus-visible {
+	color: #FFFFFF;
+	background-color: var(--rt-crimson-700);
+	border-color: var(--rt-crimson-700);
+	opacity: 1;
+}
+
+/* ---------- Mobile code blocks ---------- */
+/* The theme bleeds top-level code to the screen edge and squares it off;
+   keep the brand's bordered well instead. */
+
+@media screen and (max-width: 44.984375em) {
+	.md-content__inner > .highlight,
+	.md-content__inner > pre {
+		margin-inline: 0;
+	}
+
+	.md-content__inner > .highlight > pre > code,
+	.md-content__inner > pre code {
+		border-radius: 8px;
+	}
+
+	.md-content__inner > .highlight:is(.language-sh, .language-bash, .language-json, .language-yaml,
+		.language-python, .language-js, .language-javascript, .language-http, .language-sql) > pre > code,
+	.md-content__inner > .highlight > .filename + pre > code {
+		border-radius: 0 0 8px 8px;
+	}
+}
+
+/* ---------- Home ---------- */
+/* Landing layout: wider than the 720px article measure, prose stays at 720. */
+
+.md-content__inner:has(.rt-hero) {
+	max-width: none;
+}
+
+.md-typeset .rt-eyebrow {
+	margin: 0 0 16px;
+	font-family: var(--md-code-font-family);
+	font-size: 11px;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--rt-label);
+}
+
+.md-typeset .rt-hero {
+	position: relative;
+	padding: 56px 0 64px;
+}
+
+.md-typeset .rt-hero h1 {
+	margin: 0 0 24px;
+	font-size: clamp(40px, 6vw, 72px);
+	line-height: 1.02;
+	letter-spacing: -0.035em;
+}
+
+/* One primary button per section; the secondary action is a plain link. */
+.md-typeset .rt-textlink {
+	margin-left: 12px;
+	font-size: 15px;
+	font-weight: 500;
+	color: var(--rt-heading);
+}
+
+.md-typeset .rt-textlink:hover {
+	color: var(--md-typeset-a-color);
+}
+
+.md-typeset .rt-lead {
+	max-width: 640px;
+	margin: 0 0 32px;
+	font-size: 18px;
+	line-height: 1.6;
+}
+
+/* Entry points: asymmetric 2-column grid; miners are the primary audience, so
+   their tile spans both rows. */
+.md-typeset .rt-paths {
+	display: grid;
+	grid-template-columns: 1.3fr 1fr;
+	gap: 16px;
+	margin-bottom: 72px;
+}
+
+.md-typeset .rt-path {
+	position: relative;
+	padding: 24px 28px;
+	background-color: var(--rt-elevated);
+	border: 1px solid var(--rt-hairline);
+	border-radius: 12px;
+	transition: border-color 150ms;
+}
+
+[data-md-color-scheme="default"] .md-typeset .rt-path {
+	background-color: #FFFFFF;
+}
+
+.md-typeset .rt-path:hover,
+.md-typeset .rt-path:focus-within {
+	border-color: var(--md-primary-fg-color);
+}
+
+.md-typeset .rt-path--primary {
+	grid-row: span 2;
+}
+
+/* Miner workflow as direct links; raised above the tile's stretched link so
+   each step stays independently clickable. */
+.md-typeset ol.rt-workflow {
+	position: relative;
+	z-index: 1;
+	counter-reset: rt-wf;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0 24px;
+	margin: 24px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.md-typeset ol.rt-workflow > li {
+	counter-increment: rt-wf;
+	margin: 0;
+	padding: 10px 0;
+	border-top: 1px solid var(--rt-hairline);
+}
+
+.md-typeset ol.rt-workflow > li::before {
+	content: counter(rt-wf, decimal-leading-zero);
+	margin-right: 12px;
+	font-family: var(--md-code-font-family);
+	font-size: 11px;
+	letter-spacing: 0.1em;
+	color: var(--rt-label);
+}
+
+.md-typeset ol.rt-workflow a {
+	font-size: 15px;
+	color: var(--rt-heading);
+}
+
+.md-typeset ol.rt-workflow a:hover {
+	color: var(--md-typeset-a-color);
+}
+
+.md-typeset .rt-path h3 {
+	margin: 0 0 8px;
+	font-size: 20px;
+}
+
+.md-typeset .rt-path--primary h3 {
+	font-size: 28px;
+	letter-spacing: -0.018em;
+}
+
+.md-typeset .rt-path h3 a {
+	color: var(--rt-heading);
+}
+
+/* Whole tile is clickable through the heading link (keeps one focus stop). */
+.md-typeset .rt-path h3 a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: 12px;
+}
+
+.md-typeset .rt-path p:last-child {
+	margin-bottom: 0;
+}
+
+.md-typeset .rt-prose {
+	max-width: 720px;
+}
+
+.md-typeset .rt-prose > h2:first-child {
+	margin-top: 0;
+}
+
+/* Numbered mechanics: mono counters on a hairline track. */
+.md-typeset ol.rt-steps {
+	counter-reset: rt-step;
+	margin: 24px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.md-typeset ol.rt-steps > li {
+	counter-increment: rt-step;
+	position: relative;
+	margin: 0;
+	padding: 16px 0 16px 56px;
+	border-top: 1px solid var(--rt-hairline);
+}
+
+.md-typeset ol.rt-steps > li:last-child {
+	border-bottom: 1px solid var(--rt-hairline);
+}
+
+.md-typeset ol.rt-steps > li::before {
+	content: counter(rt-step, decimal-leading-zero);
+	position: absolute;
+	left: 0;
+	top: 18px;
+	font-family: var(--md-code-font-family);
+	font-size: 12px;
+	letter-spacing: 0.1em;
+	color: var(--md-typeset-a-color);
+}
+
+.md-typeset ol.rt-steps strong {
+	color: var(--rt-heading);
+	font-weight: 500;
+}
+
+@media screen and (max-width: 44.984375em) {
+	.md-typeset .rt-hero {
+		padding: 24px 0 40px;
+	}
+
+	.md-typeset .rt-paths {
+		grid-template-columns: 1fr;
+	}
+
+	.md-typeset .rt-path--primary {
+		grid-row: auto;
+	}
+
+	.md-typeset ol.rt-workflow {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ---------- Motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		transition: none !important;
+		animation: none !important;
+	}
 }
