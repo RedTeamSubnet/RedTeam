@@ -469,6 +469,16 @@ body {
 	background-color: var(--md-inline-code-bg);
 }
 
+/* Linked code puts the link colour on the code tint: 4.2:1 in both schemes.
+   Dark keeps the lighter 6% tint (4.62:1); light uses crimson-700 (6.34:1). */
+[data-md-color-scheme="slate"] .md-typeset a code {
+	background-color: rgba(255, 255, 255, 0.06);
+}
+
+[data-md-color-scheme="default"] .md-typeset a:not(:hover, :focus) code {
+	color: var(--rt-crimson-700);
+}
+
 .md-typeset pre > code {
 	font-size: 13px;
 	line-height: 1.65;
@@ -618,10 +628,16 @@ body {
 	--rt-signal-tint: rgba(230, 57, 80, 0.06);
 }
 
-/* A 6% tint and 40% border vanish on #000; dark needs more of the signal. */
+/* A 40% border vanishes on #000; 55% outlines the callout. The fill stays
+   at 6%: at 10% crimson links inside note callouts drop to 4.38:1. */
 [data-md-color-scheme="slate"] .md-content .md-typeset :is(.admonition, details) {
-	background-color: color-mix(in srgb, var(--rt-signal) 10%, transparent);
 	border-color: color-mix(in srgb, var(--rt-signal) 55%, transparent);
+}
+
+/* On tinted callouts crimson-600 links fall to 4.47:1 on paper (danger);
+   crimson-700 keeps 6.7:1 or better. */
+[data-md-color-scheme="default"] .md-typeset :is(.admonition, details) a:not(:hover, :focus) {
+	color: var(--rt-crimson-700);
 }
 
 /* Signal colours are tuned for ink; on paper the labels need ink text to
