@@ -31,7 +31,7 @@ pip install -U bittensor-cli
 btcli wallet new-coldkey
 ```
 
-!!! danger "SECURITY"
+!!! danger "Security"
     - This command will prompt you to enter a **password** and will generate a **mnemonic phrase** (a series of words) for wallet recovery.
     - Make sure to **securely store your mnemonic phrase**, as it cannot be recovered if lost (only shown once).
     - Never share your coldkey, mnemonic phrase, or password with anyone.
@@ -67,7 +67,7 @@ btcli wallet new-coldkey \
 
 ### 2.2. Create a hotkey
 
-!!! warning "IMPORTANT"
+!!! warning "Important"
     - Hotkey is linked to the coldkey, so ensure you have created the coldkey first.
     - Make sure to use the same **wallet name** and **wallet path** as your coldkey when creating the hotkey.
     - Your hotkey will be stored on your system and used for frequent operations like mining, validating, etc.

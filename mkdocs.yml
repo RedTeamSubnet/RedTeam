@@ -1,5 +1,5 @@
 site_name: RedTeam Subnet - Docs
-site_description: "The RedTeam subnet by Innerworks is a decentralized platform designed to drive innovation in cybersecurity through competitive programming challenges."
+site_description: "The RedTeam subnet by Innerworks runs competitive cybersecurity programming challenges. Miners submit code solutions; validators run them in isolated sandboxes and score them."
 site_url: https://docs.theredteam.io
 repo_name: RedTeamSubnet/RedTeam
 repo_url: https://github.com/RedTeamSubnet/RedTeam
@@ -10,6 +10,7 @@ extra_css:
   - assets/css/extra.css
 theme:
   name: material
+  custom_dir: overrides
   language: en
   # Fonts are loaded in extra.css with the brand's exact weights.
   font: false

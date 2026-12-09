@@ -47,11 +47,11 @@ btcli subnet register \
     --yes
 ```
 
-!!! info "INFO"
+!!! info "Info"
     - It may take a few moments for the registration to be processed on the network.
     - The registration cost is effectively burnt once you have successfully registered.
 
-!!! success "SUCCESS"
+!!! success "Success"
     After successful registration, your wallet will be listed as a member and will take a seat (UID) in the subnet.
 
 ## 2. Verify your registration
