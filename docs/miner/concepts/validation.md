@@ -80,18 +80,12 @@ Validation also ensures your submission is ready for fair comparison:
 
 ### Before Submission
 
-!!! tip "Use the Testing Playground"
-    RedTeam provides a [Testing Playground](https://replit.com/@redteamsn61/absnifferv1eslintcheck?v=2#README.md) where you can:
-    - Test your code against linting rules
-    - Verify it passes validation checks
-    - Check for any issues before submitting
-    - See exactly what validators will test
-
-The playground uses the exact same linting and validation rules as the production system, so you can be confident your code will pass.
+!!! tip "Use the challenge's testing manual"
+    Each challenge's testing manual lists the local checks to run before submitting, for example Ruff and the local `/solve` check in the [Bot Virus testing manual](../../challenges/bot_virus/testing_manuals.md). A local pass confirms that a submission meets the requirements; it does not guarantee the production score.
 
 ### Local Testing
 
-Before using the playground, you can test locally:
+Run the linters locally:
 
 ```bash
 # For JavaScript challenges
@@ -121,7 +115,7 @@ If your submission fails validation, you'll see an **"Invalid"** status on your 
     - Extraneous code that shouldn't be there
     - Code that doesn't follow challenge specifications
 
-4. **Test again**: Use the Testing Playground to verify your fixes
+4. **Test again**: Rerun the checks from the challenge's testing manual
 5. **Resubmit**: Once fixed, submit a new version
 
 ### Example Issues
@@ -173,7 +167,7 @@ A submission must be **Valid** before it can even be scored. If it's Invalid, th
 
 1. **Run the linter locally** to catch style issues early
 2. **Run Ruff checks when required by the challenge** (using the provided `.ruff.toml`)
-3. **Test in the playground** to verify validation will pass
+3. **Rerun the testing manual checks** to confirm validation will pass
 4. **Remove all unnecessary code** - keep only what's required
 5. **Follow the challenge specs exactly** - don't add extras
 6. **Check for common issues** - unused functions, wrong file structure, missing files
@@ -192,7 +186,7 @@ A submission must be **Valid** before it can even be scored. If it's Invalid, th
 2. **Review the output carefully** - the error messages are specific
 3. **Fix one issue at a time** - makes it easier to identify what was wrong
 4. **Test again before resubmitting** - verify your fixes work
-5. **Compare to the playground** - see if playground and your code match
+5. **Compare with the challenge template** - check that your code keeps the template's structure
 
 !!! info "Validation Helps You Win"
     The validation system isn't meant to punish miners - it's designed to ensure fair competition. When everyone's code is validated equally, your actual solution quality determines your success, not tricks or exploits.
@@ -202,4 +196,3 @@ A submission must be **Valid** before it can even be scored. If it's Invalid, th
 - See each [Challenges](../../challenges/README.md) requirements for specific validation rules
 - See [Dashboard Documentation](dashboard.md) to understand how to interpret your validation results
 - See [Status Lifecycle](dashboard.md#submission-status-lifecycle) for details on the Invalid status
-- Visit the [Testing Playground](https://replit.com/@redteamsn61/absnifferv1eslintcheck?v=2#README.md) to test your code before submitting

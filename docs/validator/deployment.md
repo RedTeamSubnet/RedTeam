@@ -33,7 +33,7 @@ Docker Compose is the recommended method for production deployments. It provides
 
 **For complete setup instructions and advanced configuration, see:**
 
-**[→ Validator Repository README](https://github.com/RedTeamSubnet/validator/blob/main/README.md)**
+**[Validator repository README](https://github.com/RedTeamSubnet/validator/blob/main/README.md)**
 
 ---
 
