@@ -45,7 +45,7 @@ COMMITS:
 ${filtered_commits}
 
 Rules:
-1. Group into: ## Features, ## Improvements, ## Bug Fixes, ## Other Changes
+1. Group into: ### Features, ### Improvements, ### Bug Fixes, ### Other Changes (level 3: the caller adds the level-2 version heading)
 2. Skip empty sections
 3. One line per change: "- Description (@author)". But be careful to this case where username includes space you need to skip `@` symbol and use only username.
 4. NO intro phrases like "Here's a changelog" or explanations

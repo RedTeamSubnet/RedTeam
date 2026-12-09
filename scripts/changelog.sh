@@ -126,7 +126,8 @@ generate_pr_changelog() {
     _release_notes=$(gh release view --json body -q ".body")
     echo "## ${_release_tag} ($(date '+%Y-%m-%d'))"
     echo ""
-    echo "${_release_notes}"
+    # Nest the release body under the version heading above.
+    echo "${_release_notes}" | sed 's/^#/##/'
 }
 
 # Generate changelog using commit analysis

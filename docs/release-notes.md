@@ -8,95 +8,95 @@ hide:
 
 ## 4.12.1 (2026-12-08)
 
-## Improvements
+### Improvements
 - remove bex_tracer challenge and update active challenges configuration (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - update the documentation of ada challenge (@aliyuldashev)
 
 ## 4.12.0 (2026-11-27)
 
-## Improvements
+### Improvements
 - Update bot virus challenge version and increase incentive weight for bex tracer challenge (@aliyuldashev)
 - Remove ada_detection submodule (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Merge remote-tracking branch 'origin/main' into dev (@aliyuldashev)
 - Update Bot Virus challenge documentation and navigation for v2 (@aliyuldashev)
 
 ## 4.11.1 (2026-11-24)
 
-## Other Changes
+### Other Changes
 - Set update policy for bot virus submodule to 'none' (@aliyuldashev)
 
 ## 4.11.0 (2026-11-24)
 
-## Features
+### Features
 - update bot virus challenge configuration and incentives (@aliyuldashev)
 - add bot virus challenge configuration and submodule (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - update submodule inclusion setting and bump version to 4.11.0 (@aliyuldashev)
 - adjust challenge incentive weights for bex_tracer_v1 and ada_detection_v3 (@aliyuldashev)
 
 ## 4.10.10 (2026-10-13)
 
-## Improvements
+### Improvements
 - simplify resource limits and security options in compose.yml (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - adjust challenge incentive weights and max unique commits for bex_tracer_v1 and ada_detection_v3 (@abdibekbolot)
 
-## Other Changes
+### Other Changes
 - remove todo-tree extension from recommendations (@BatkhuuByambajav)
 
 ## 4.10.9 (2026-10-05)
 
-## Improvements
+### Improvements
 - simplify resource limits and security options in compose.yml (@aliyuldashev)
 - increase max_unique_commits for ada_detection_v3 challenge (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - remove todo-tree extension from recommendations (@Batkhuu)
 
 ## 4.10.8 (2026-09-29)
 
-## Improvements
+### Improvements
 - simplify resource limits and security options in compose.yml (@aliyuldashev)
 - move bot_virus to inactive challenges and update bex_tracer subproject commit; increase shm_size for bex_tracer_v1 (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - remove todo-tree extension from recommendations (@Batkhuu Byambajav)
 - Merge remote-tracking branch 'origin/dev' (@aliyuldashev)
 - update submodule URLs to relative paths for ada_detection and bex_tracer challenges (@Batkhuu Byambajav)
 
 ## 4.10.7 (2026-09-27)
 
-## Features
+### Features
 - Add BEX Tracer testing manual with setup and scoring instructions (@aliyuldashev)
 - Add BEX Tracer challenge and update navigation structure (@aliyuldashev)
 
-## Improvements
+### Improvements
 - Update bex_tracer and ada_detection challenge images and versions to 1.0.0 and 3.0.5 respectively (@aliyuldashev)
 - Update bex_tracer challenge configuration and dependencies (@aliyuldashev)
 - Replace bot_virus challenge with bex_tracker challenge configuration (@aliyuldashev)
 - Rename bex_tracker to bex_tracer in configuration files (@aliyuldashev)
 - Streamline error message for miner Docker image authentication and remove unused build_challenge_image function (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - Update bex_tracer challenge image and version to 0.0.3; adjust minimum acceptable score for ada_detection_v3 (@aliyuldashev)
 - Update URL for bex_tracer submodule in .gitmodules (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Merge pull request #149 from RedTeamSubnet/challenge/bex_tracker (@AbdilazhanovBekbolot)
 - Update submodules by adding bex_tracker and removing bot_virus (@aliyuldashev)
 
 ## 4.10.6 (2026-09-19)
 
-## Features
+### Features
 - add order_number parameter to trigger_run and related functions (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - update actions/checkout and actions/setup-python to v7 in workflow files (@Batkhuu Byambajav)
 - update ada_detection challenge image version to 3.0.4 (@aliyuldashev)
 - update subproject commit for bv-bot-runner (@Batkhuu Byambajav)
@@ -105,46 +105,46 @@ hide:
 
 ## 4.10.5 (2026-09-13)
 
-## Other Changes
+### Other Changes
 - update ada_detection challenge image version to 3.0.3 (@aliyuldashev)
 
 ## 4.10.4 (2026-09-09)
 
-## Features
+### Features
 - limit the number of unique reference commits based on configuration for compare all (@aliyuldashev)
 
 ## 4.10.3 (2026-09-09)
 
-## Other Changes
+### Other Changes
 - Update subproject commits for ada_detection and bot_virus; limit reference commits to first three in comparison (@aliyuldashev)
 - Update actions/checkout and actions/setup-python to v7 across workflows (@Batkhuu)
 - Update bot_virus subproject commit reference (@Batkhuu)
 
 ## 4.10.2 (2026-08-28)
 
-## Bug Fixes
+### Bug Fixes
 - update challenge navigation and fix ADA-3 headless detection script reference (@aliyuldashev)
 
 ## 4.10.1 (2026-08-27)
 
-## Other Changes
+### Other Changes
 - Update scoring criteria and clarify human detection requirements for ADA-3 challenge (@aliyuldashev)
 
 ## 4.10.0 (2026-08-26)
 
-## Features
+### Features
 - add ADA detection challenge and update related documentation (@abdibekbolot)
 
-## Improvements
+### Improvements
 - simplify challenge input handling in Controller and update subproject commits (@aliyuldashev)
 - remove ab_sniffer challenge and update ada_detection references (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - update ADA detection challenge image version and enhance development workflow documentation (@aliyuldashev)
 - remove orphan flowprint gitlink and repin aad_challenge (@abdibekbolot)
 - update environment variable names for ada_detection_v3 challenge (@abdibekbolot)
 
-## Other Changes
+### Other Changes
 - update bot virus challenge image version to 1.0.4 (@aliyuldashev)
 - update volume path for ada_detection challenge logs (@aliyuldashev)
 - update max_unique_commits to 7 for bot_virus_v1 and ada_detection_v3 challenges (@aliyuldashev)
@@ -152,127 +152,127 @@ hide:
 
 ## 4.9.7 (2026-08-22)
 
-## Improvements
+### Improvements
 - Update the same hotkey comparison (@aliyuldashev)
 - Enhance comparison process documentation with detailed same-score analysis (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Update abs_challenge submodule to version 6.0.4 (@aliyuldashev)
 - Update bot virus challenge requirements and implementation guidelines (@aliyuldashev)
 
 ## 4.9.6 (2026-08-11)
 
-## Improvements
+### Improvements
 - Rename VM endpoint environment variable for clarity (@aliyuldashev)
 
 ## 4.9.5 (2026-08-11)
 
-## Improvements
+### Improvements
 - Update bot virus challenge environment variable for VM endpoint (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Merge remote-tracking branch 'origin/main' into dev (@aliyuldashev)
 
 ## 4.9.4 (2026-08-10)
 
-## Improvements
+### Improvements
 - Enable simple bot check and update log directory (@aliyuldashev)
 
 ## 4.9.3 (2026-08-09)
 
-## Improvements
+### Improvements
 - Improve error logging for commit update failures in StorageManager (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Update challenge image version for bot_virus_v1 to 1.0.3 (@aliyuldashev)
 
 ## 4.9.2 (2026-08-09)
 
-## Improvements
+### Improvements
 - Update minimum acceptable score for challenges in configuration (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Merge remote-tracking branch 'origin/main' into dev (@aliyuldashev)
 
 ## 4.9.1 (2026-08-07)
 
-## Features
+### Features
 - Add Bot Virus challenge and update related documentation; mark FlowPrint as deprecated (@aliyuldashev)
 
-## Improvements
+### Improvements
 - Update bot virus challenge dependencies and image version to 1.0.2 (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - Update bot virus challenge dependencies and image version to 1.0.1 (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Update Bot Virus challenge documentation to clarify submission requirements and local testing configuration (@aliyuldashev)
 
 ## 4.9.0 (2026-08-05)
 
-## Features
+### Features
 - add bot virus challenge and update related configurations (@aliyuldashev)
 
-## Improvements
+### Improvements
 - update bot virus challenge description to clarify purpose (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - uncomment validation for miner container image format (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - update challenge incentive weight and remove unnecessary ulimits for bot virus challenge (@aliyuldashev)
 - remove flowprint submodule from .gitmodules (@aliyuldashev)
 
 ## 4.8.4 (2026-08-04)
 
-## Bug Fixes
+### Bug Fixes
 - handle miner hotkey changes in update_miner_infos method (@aliyuldashev)
 
 ## 4.8.3 (2026-08-02)
 
-## Bug Fixes
+### Bug Fixes
 - set default user_id in _compare_same_score_outputs method (@aliyuldashev)
 
 ## 4.8.2 (2026-08-01)
 
-## Bug Fixes
+### Bug Fixes
 - set default value for user_id in _compare_same_score_outputs method (@aliyuldashev)
 
 ## 4.8.1 (2026-07-29)
 
-## Improvements
+### Improvements
 - Improve error logging messages and handle empty baseline comparison data (@aliyuldashev)
 
 ## 4.8.0 (2026-07-28)
 
-## Features
+### Features
 - Add user_id to comparison and submission payloads in Controller (@aliyuldashev)
 
-## Improvements
+### Improvements
 - Streamline challenge score calculations and remove unused alpha score methods in MinerManager (@aliyuldashev)
 - Comment out unused alpha burn score calculations in MinerManager (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - Update documentation links and clean up __all__ in __init__.py (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Update scoring system description to emphasize decay mechanism and remove alpha burn details (@aliyuldashev)
 - Update flp_challenge dependency to version 1.0.4 (@aliyuldashev)
 - Merge pull request #143 from RedTeamSubnet/dev (@aliyuldashev)
 
 ## 4.8.0 (2026-07-28)
 
-## Features
+### Features
 - Add user_id to comparison and submission payloads in Controller (@aliyuldashev)
 
-## Improvements
+### Improvements
 - Comment out unused alpha burn score calculations in MinerManager (@aliyuldashev)
 - Streamline challenge score calculations and remove unused alpha score methods in MinerManager (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - Update documentation links and clean up __all__ in __init__.py (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - [src/challenges/flowprint] Merge branch 'main' of https://github.com/RedTeamSubnet/flowprint-challenge (@aliyuldashev)
 - [src/challenges/flowprint] Merge remote-tracking branch 'origin/main' (@aliyuldashev)
 - [src/challenges/flowprint] Update dataset remove some columns (@aliyuldashev)
@@ -281,7 +281,7 @@ hide:
 
 ## 4.7.10 (2026-07-21)
 
-## Other Changes
+### Other Changes
 - Merge remote-tracking branch 'origin/main' (@aliyuldashev)
 - chore: update dataset remove some columns (@aliyuldashev)
 - deps: update flowprint challenge image to version 1.0.3 (@aliyuldashev)
@@ -289,103 +289,103 @@ hide:
 
 ## 4.7.9 (2026-07-18)
 
-## Other Changes
+### Other Changes
 - Downgrade flp_challenge dependency to version 1.0.2 in requirements.txt (@aliyuldashev)
 
 ## 4.7.8 (2026-07-18)
 
-## Bug Fixes
+### Bug Fixes
 - update type hints for Bittensor Metagraph in challenge and miner managers; improve formatting in utils (@aliyuldashev)
 - uncomment challenge dependencies in requirements.txt (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - update subproject commits for ab_sniffer and flowprint challenges; update requirements for abs_challenge and flp_challenge (@aliyuldashev)
 - update challenge dependencies to specific commit hashes in requirements.txt (@aliyuldashev)
 
 ## 4.7.7 (2026-07-17)
 
-## Features
+### Features
 - remove flowradar challenge and update related configurations (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - update navigation and remove outdated CI/CD design spec (@abdibekbolot)
 
 ## 4.7.6 (2026-07-15)
 
-## Other Changes
+### Other Changes
 - Update flowprint challenge image version to 1.0.1 (@aliyuldashev)
 
 ## 4.7.5 (2026-07-14)
 
-## Other Changes
+### Other Changes
 - update flowradar challenge image version to 2.0.2 (@aliyuldashev)
 
 ## 4.7.4 (2026-07-13)
 
-## Features
+### Features
 - Add FlowPrint OS classification challenge documentation and resources (@aliyuldashev)
 - Add flowprint challenge and update related configurations (@abdibekbolot)
 
-## Bug Fixes
+### Bug Fixes
 - Update links to deprecated challenge documentation for consistency (@aliyuldashev)
 - Update flowprint challenge CSV paths and improve error handling in controller (@aliyuldashev)
 - Standardize challenge names in navigation file (@aliyuldashev)
 - Update flowprint challenge CSV paths for training and testing data (@abdibekbolot)
 
-## Other Changes
+### Other Changes
 - Update subproject commit reference for flowprint challenge (@aliyuldashev)
 
 ## 4.7.3 (2026-06-29)
 
-## Other Changes
+### Other Changes
 - updating challenge versions (@aliyuldashev)
 
 ## 4.7.2 (2026-06-24)
 
-## Features
+### Features
 - update flowradar challenge to v2.0.0 and rename configuration (@aliyuldashev)
 - update FlowRadar documentation to prohibit embedding model weights in submissions (@aliyuldashev)
 - add FlowRadar v2 challenge documentation and assets (@aliyuldashev)
 - add FlowRadar v1 documentation for historical reference and submission guidelines (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - update flowradar subproject commit reference (@aliyuldashev)
 
 ## 4.7.1 (2026-06-23)
 
-## Features
+### Features
 - update abs_challenge dependency to v6.0.1 and adjust challenge image version (@aliyuldashev)
 - update navigation structure for AB Sniffer challenges and deprecate v5 documentation (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - merge versioning standardization into dev (@abdibekbolot)
 - standardize versioning - remove v prefix, add date Docker tag, fix workflow trigger (@abdibekbolot)
 
 ## 4.7.0 (2026-06-15)
 
-## Features
+### Features
 - update ab_sniffer challenge configuration and replace historical_fingerprinter with abs_challenge (@aliyuldashev)
 - update active challenges configuration and enhance environment variable handling (@aliyuldashev)
 - add ab_sniffer submodule for challenge integration (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - [src/challenges/flowradar] merge versioning standardization into dev (@abdibekbolot)
 - [src/challenges/flowradar] standardize versioning - remove v prefix, add date Docker tag, fix workflow trigger (@abdibekbolot)
 - standardize versioning - remove v prefix, add date Docker tag, fix workflow trigger (@abdibekbolot)
 - merge versioning standardization into dev (@abdibekbolot)
 
-## Other Changes
+### Other Changes
 - update AB Sniffer challenge documentation for v6, enhancing clarity and structure (@aliyuldashev)
 - Merge pull request #132 from RedTeamSubnet/dev (@aliyuldashev)
 - remove historical_fingerprinter submodule (@aliyuldashev)
 
 ## 4.6.4 (2026-05-25)
 
-## Features
+### Features
 - Enhance scoring system with detailed breakdown and result handling (Historical Fingerprinter) (@aliyuldashev)
 - Add state_view methods for ScoringLog, ComparisonLog, and MinerChallengeCommit (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - Merge versioning standardization into dev (FlowRadar) (@abdibekbolot)
 - Standardize versioning - remove v prefix, add date Docker tag, fix workflow trigger (FlowRadar) (@abdibekbolot)
 - Merge versioning standardization into dev (Historical Fingerprinter) (@abdibekbolot)
@@ -393,24 +393,24 @@ hide:
 
 ## 4.6.3 (2026-05-20)
 
-## Features
+### Features
 - enhance scoring system with detailed breakdown and result handling (@aliyuldashev)
 
-## Improvements
+### Improvements
 - update flowradar challenge image version to '1.1.1-2026-05-20' (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - merge versioning standardization into dev (@abdibekbolot)
 - standardize versioning - remove v prefix, add date Docker tag, fix workflow trigger (@abdibekbolot)
 
 ## 4.6.2 (2026-05-19)
 
-## Features
+### Features
 - Enhance scoring system with detailed breakdown and result handling (src/challenges/historical_fingerprinter) (@aliyuldashev)
 - Add security policy document outlining vulnerability reporting and response procedures (@abdibekbolot)
 - Enhance scoring system with detailed breakdown and result handling (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - Merge versioning standardization into dev (src/challenges/flowradar) (@abdibekbolot)
 - Standardize versioning - remove v prefix, add date Docker tag, fix workflow trigger (src/challenges/flowradar) (@abdibekbolot)
 - Merge versioning standardization into dev (src/challenges/historical_fingerprinter) (@abdibekbolot)
@@ -421,60 +421,60 @@ hide:
 - Standardize versioning - remove v prefix from git tags and release names (@abdibekbolot)
 - Merge versioning standardization into dev (@abdibekbolot)
 
-## Other Changes
+### Other Changes
 - Add CI/CD versioning standardization design spec (@abdibekbolot)
 
 ## v4.6.1 (2026-05-14)
 
-## Other Changes
+### Other Changes
 - Update historical_fingerprinter version to 2.0.1 in requirements and active challenges (@aliyuldashev)
 
 ## v4.6.0 (2026-05-11)
 
-## Features
+### Features
 - adding hfp-2 (@aliyuldashev)
 - add Historical Fingerprinter v2 documentation and update challenge versions (@aliyuldashev)
 
-## Improvements
+### Improvements
 - update challenge dependencies and incentive weights for historical fingerprinter and flowradar (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - increase default timeout for challenge comparison requests to 240 seconds (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - enhance miner lifecycle and validation documentation with detailed flow and Ruff checks (@aliyuldashev)
 - add Ruff format check instructions to FlowRadar v1 documentation (@aliyuldashev)
 - Update SVG logos and documentation for device fingerprinting challenges (@aliyuldashev)
 
 ## v4.5.8 (2026-05-03)
 
-## Other Changes
+### Other Changes
 - update historical_fingerprinter and flr_challenge versions to v1.1.8 and v1.0.3 respectively (@aliyuldashev)
 
 ## v4.5.7 (2026-04-27)
 
-## Other Changes
+### Other Changes
 - updating flr version (@aliyuldashev)
 
 ## v4.5.6 (2026-04-26)
 
-## Other Changes
+### Other Changes
 - update commit limits to reflect one commit per day and latest commit wins policy (@aliyuldashev)
 - update flowradar challenge image version to 1.0.1 (@aliyuldashev)
 - update reveal interval documentation to reflect 24-hour commit cooldown (@aliyuldashev)
 
 ## v4.5.5 (2026-04-24)
 
-## Features
+### Features
 - Update FlowRadar challenge configuration for image and script path (@aliyuldashev)
 - Update FlowRadar challenge configuration for logging and data directory (@aliyuldashev)
 - Update FlowRadar challenge configuration for image, target, manager, and script path (@aliyuldashev)
 - Adding FlowRadar VPN detection challenge (@aliyuldashev)
 
-## Bug Fixes
+### Bug Fixes
 - Miner issues (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Adjust comparison score threshold for validation skipping (@aliyuldashev)
 - Updating testing manuals of hfp challenge (@aliyuldashev)
 - Updating challenge version (@aliyuldashev)
@@ -489,79 +489,79 @@ hide:
 
 ## v4.5.4 (2026-04-21)
 
-## Bug Fixes
+### Bug Fixes
 - ensure docker_username retrieval uses string index for consistency (@aliyuldashev)
 
 ## v4.5.3 (2026-04-20)
 
-## Features
+### Features
 - Update submission workflow to include Docker Hub credentials configuration and security guidelines (@abdibekbolot)
 - Enhance challenge score calculations to include Docker usernames (@aliyuldashev)
 
-## Improvements
+### Improvements
 - Update documentation for Docker Hub Registry and Personal Access Token (PAT) usage (@abdibekbolot)
 - Update .env variable table formatting for clarity in Docker Hub credentials section (@abdibekbolot)
 - Add documentation for Docker Hub Registry and Personal Access Token (PAT) usage (@abdibekbolot)
 
-## Other Changes
+### Other Changes
 - Merge remote-tracking branch 'origin/main' into dev (@aliyuldashev)
 
 ## v4.5.2 (2026-04-19)
 
-## Features
+### Features
 - Enhance run_container to support miner authentication and improve image cleanup (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Update subproject commits for dev_fingerprinter and historical_fingerprinter (@aliyuldashev)
 
 ## v4.5.1 (2026-04-18)
 
-## Bug Fixes
+### Bug Fixes
 - update commit time check to 24 hours (@aliyuldashev)
 
 ## v4.5.0 (2026-04-18)
 
-## Features
+### Features
 - Rename REVEAL_INTERVAL to COMMIT_COOLDOWN and update references (@aliyuldashev)
 - Increase commit cooldown to 1 day (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Merge pull request #118 from RedTeamSubnet/rt-496-increase-the-commit-cooldown-to-1-day (@aliyuldashev)
 
 ## v4.4.5 (2026-04-15)
 
-## Other Changes
+### Other Changes
 - Updating timeout and setting log directory (@aliyuldashev)
 
 ## v4.4.4 (2026-04-12)
 
-## Features
+### Features
 - Enhance comparison logic and add same score comparison functionality (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - Updating challenge version (@aliyuldashev)
 
 ## v4.4.3 (2026-04-09)
 
-## Other Changes
+### Other Changes
 - update historical_fingerprinter to version 1.1.3 (@aliyuldashev)
 
 ## v4.4.2 (2026-04-08)
 
-## Other Changes
+### Other Changes
 - updating challenge versions (@aliyuldashev)
 
 ## v4.4.1 (2026-04-08)
 
-## Bug Fixes
+### Bug Fixes
 - hfp challenge ulimit issue (@aliyuldashev)
 
-## Other Changes
+### Other Changes
 - update challenge images to latest versions (@aliyuldashev)
 
 ## v4.4.0 (2026-04-01)
 
-## Changes
+### Changes
 
 - Update navigation and documentation for Historical Fingerprinter challenge (@aliyuldashev)
 - Update historical_fingerprinter configuration for API data directory (@aliyuldashev)
@@ -599,8 +599,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v4.3.1 -->
 
-## What's Changed
-### Other
+### What's Changed
+#### Other
 * documentation to clarify and streamline the process for building and publishing a miner solution as a Docker image. by @abdibekbolot in https://github.com/RedTeamSubnet/RedTeam/pull/110
 
 
@@ -610,8 +610,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v4.3.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Update DFP version and reduce reveal interval to 3 hours by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/109
 
 
@@ -637,10 +637,10 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v4.2.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Device Fingerprinter V2 by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/105
-### Documentation
+#### Documentation
 * documentation for the Device Fingerprinter challenge, clarifies requirements and scoring by @abdibekbolot in https://github.com/RedTeamSubnet/RedTeam/pull/106
 
 
@@ -658,10 +658,10 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v4.1.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * New challenge & improve stability by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/104
-### Other
+#### Other
 * chore(deps): update setuptools requirement from <81.0.0,>=70.0.0 to >=70.0.0,<83.0.0 by @dependabot[bot] in https://github.com/RedTeamSubnet/RedTeam/pull/103
 
 
@@ -671,11 +671,11 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v4.0.1 -->
 
-## What's Changed
-### Other
+### What's Changed
+#### Other
 * chore(deps): update pytest requirement from <9.0.0,>=8.0.2 to >=8.0.2,<10.0.0 by @dependabot[bot] in https://github.com/RedTeamSubnet/RedTeam/pull/101
 
-## New Contributors
+### New Contributors
 * @dependabot[bot] made their first contribution in https://github.com/RedTeamSubnet/RedTeam/pull/101
 
 **Full Changelog**: https://github.com/RedTeamSubnet/RedTeam/compare/v4.0.0...v4.0.1
@@ -684,8 +684,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v4.0.0 -->
 
-## What's Changed
-### Breaking Changes
+### What's Changed
+#### Breaking Changes
 * Refactor: Restructuring & Separation by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/94
 
 
@@ -703,8 +703,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.1.1 -->
 
-## What's Changed
-### Fixes
+### What's Changed
+#### Fixes
 * Synchronisation of states by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/92
 
 
@@ -714,11 +714,11 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.1.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Anti-Detect Automation Detection by @abdibekbolot in https://github.com/RedTeamSubnet/RedTeam/pull/90
 
-## New Contributors
+### New Contributors
 * @abdibekbolot made their first contribution in https://github.com/RedTeamSubnet/RedTeam/pull/90
 
 **Full Changelog**: https://github.com/RedTeamSubnet/RedTeam/compare/v3.0.0...v3.1.0
@@ -727,8 +727,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.0.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Auto Browser Sniffer & New Subnet Structure for the Challenges by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/87
 
 
@@ -738,8 +738,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.9.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * feat: integrate internal services by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/85
 
 
@@ -781,8 +781,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.8.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Auto Browser Sniffer v4 by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/83
 
 
@@ -800,8 +800,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.6.2 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Reliable State Syncing & Comparison by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/82
 
 
@@ -819,8 +819,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.6.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Update the comparison and anonymize the Docker Hub ID. by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/81
 
 
@@ -830,10 +830,10 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.5.1 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Comparison & DFP Documentation by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/80
-### Other
+#### Other
 * New challenge - dev_fingerprinter_v1 (Device Fingerprinting Challenge) by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/79
 
 
@@ -843,8 +843,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.5.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * New challenge & scoring order by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/77
 * New challenge & scoring order by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/78
 
@@ -855,10 +855,10 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.4.0 -->
 
-## What's Changed
-### Breaking Changes
+### What's Changed
+#### Breaking Changes
 * Adding auto browser sniffer v3 by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/76
-### Features
+#### Features
 * testing environment for ab_sniffer_v1 and humanize_behaviour_v4 by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/72
 * Feat/change logic by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/74
 * New Auto-Browser-Sniffer challenge and Core logic update by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/75
@@ -870,10 +870,10 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.3.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * new ab_sniffer_v1 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/69
-### Other
+#### Other
 * new ab_sniffer_v1 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/71
 
 
@@ -883,10 +883,10 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.2.0 -->
 
-## What's Changed
-### Breaking Changes
+### What's Changed
+#### Breaking Changes
 * new hb_v4 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/68
-### Features
+#### Features
 * new hb_v4 challenge by @BaratovSokhibjon in https://github.com/RedTeamSubnet/RedTeam/pull/70
 
 
@@ -896,13 +896,13 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.1.0 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Feature/json log formatting by @renesweet24 in https://github.com/RedTeamSubnet/RedTeam/pull/65
 * feat(RT-127): Change weight distribution by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/66
 * Weighting system change by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/67
 
-## New Contributors
+### New Contributors
 * @renesweet24 made their first contribution in https://github.com/RedTeamSubnet/RedTeam/pull/65
 
 **Full Changelog**: https://github.com/RedTeamSubnet/RedTeam/compare/v2.0.0...v2.1.0
@@ -911,13 +911,13 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v2.0.0 -->
 
-## What's Changed
-### Other
+### What's Changed
+#### Other
 * Hotfix/commit issues by @haihp02 in https://github.com/RedTeamSubnet/RedTeam/pull/61
 * Add auto-updater functionality for validator. by @ap-choji in https://github.com/RedTeamSubnet/RedTeam/pull/62
 * Migrate to new domain by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/63
 
-## New Contributors
+### New Contributors
 * @ap-choji made their first contribution in https://github.com/RedTeamSubnet/RedTeam/pull/62
 
 **Full Changelog**: https://github.com/RedTeamSubnet/RedTeam/compare/v1.0.2...v2.0.0
@@ -926,8 +926,8 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v1.0.2 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * feat: threading for forward, set_weight for validators, fix hb_v3 batch, update challenges by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/60
 
 
@@ -937,10 +937,10 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v1.0.1 -->
 
-## What's Changed
-### Features
+### What's Changed
+#### Features
 * Fix: Correct Commit Timestamp Update in Validators by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/59
-### Fixes
+#### Fixes
 * Bugfix: Validator error on revealing commits by @haihp02 in https://github.com/RedTeamSubnet/RedTeam/pull/58
 
 
@@ -950,18 +950,18 @@ hide:
 
 <!-- Release notes generated using configuration in .github/release.yml at v1.0.0 -->
 
-## What's Changed
-### Breaking Changes
+### What's Changed
+#### Breaking Changes
 * Major Update: New Adversarial Challenges, Enhanced Humanize Behavior v2, and Script Uniqueness System by @ohayek in https://github.com/RedTeamSubnet/RedTeam/pull/47
 * Introducing New Challenge & CICD by @aliyuldashev in https://github.com/RedTeamSubnet/RedTeam/pull/57
-### Features
+#### Features
 * feat: Add new challenge configuration for 'webui_auto' challenge. by @bybatkhuu in https://github.com/RedTeamSubnet/RedTeam/pull/10
 * Score update hotfix by @haihp02 in https://github.com/RedTeamSubnet/RedTeam/pull/52
-### Fixes
+#### Fixes
 * Fix miner's state issue and minor bugs in humanize_behaviour_v1 challenge by @bybatkhuu in https://github.com/RedTeamSubnet/RedTeam/pull/33
-### Documentation
+#### Documentation
 * Update GitHub workflows for version bumping and documentation publishing by @bybatkhuu in https://github.com/RedTeamSubnet/RedTeam/pull/44
-### Other
+#### Other
 * Refactor, add  resource limits, emission pool by @vietbeu in https://github.com/RedTeamSubnet/RedTeam/pull/1
 * Update docs by @vietbeu in https://github.com/RedTeamSubnet/RedTeam/pull/2
 * Prevent miner connect internet by @vietbeu in https://github.com/RedTeamSubnet/RedTeam/pull/4
@@ -988,7 +988,7 @@ hide:
 * Miners 's alpha burn by @haihp02 in https://github.com/RedTeamSubnet/RedTeam/pull/53
 * Update on Scoring by @haihp02 in https://github.com/RedTeamSubnet/RedTeam/pull/56
 
-## New Contributors
+### New Contributors
 * @Michael89 made their first contribution in https://github.com/RedTeamSubnet/RedTeam/pull/9
 * @ohayek made their first contribution in https://github.com/RedTeamSubnet/RedTeam/pull/47
 
