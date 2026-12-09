@@ -46,7 +46,7 @@ git clone https://github.com/RedTeamSubnet/validator.git && \
 
 ### 3.1. Configure environment variables
 
-!!! danger "IMPORTANT"
+!!! danger "Important"
     Make sure to change the **wallet directory**, **wallet name**, and **hotkey name** variables in the **`.env`** file to match your wallet and hotkey:
 
     ```sh
@@ -93,5 +93,5 @@ Once running, monitor your validator's logs:
 docker compose logs -f --tail 100 agent-validator
 ```
 
-!!! warning "IMPORTANT"
+!!! warning "Important"
     Check your validator's performance and VTRUST score on the network.

@@ -70,7 +70,7 @@ The following columns provide comprehensive information about each of your submi
 
 These three columns contain detailed JSON data that you can expand by clicking on them:
 
-- **Validation Output**: Result of internal validation checksL
+- **Validation Output**: Result of internal validation checks
     - Which validation checks passed or failed
     - Details about what was validated
     - Helpful for debugging rejected submissions
@@ -95,7 +95,7 @@ Every submission moves through several statuses as it's evaluated and processed.
 Your submission typically follows this journey:
 
 ```mermaid
-graph LR
+graph TD
     A[Received] --> V[Valid?]
     V -->|Yes| C{Accepted?}
     C -->|Yes| D[Accepted]
