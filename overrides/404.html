@@ -1,0 +1,8 @@
+{#- Replaces the theme's bare "404 - Not found" with a way back. The 404 page is
+    served at any URL, so the home link is root-absolute. -#}
+{% extends "main.html" %}
+{% block content %}
+  <h1>Page not found</h1>
+  <p>There is no page at this address. It may have moved, or belonged to a challenge version that was retired.</p>
+  <p><a href="/">Go to the docs home</a> or use search to find the page.</p>
+{% endblock %}
