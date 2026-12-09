@@ -208,7 +208,7 @@ We maintain strict originality standards:
 - [Building a Submission Commit](../../miner/workflow/3.build-and-publish.md) - General submission instructions
 - [Challenge Repository](https://github.com/RedTeamSubnet/historical-fingerprinter-challenge/)
 - [Miner Repository](https://github.com/RedTeamSubnet/miner/)
-- [CreepJS Documentation](https://github.com/Abel666999/CreepJS)
+- [CreepJS Documentation](https://github.com/abrahamjuliot/creepjs)
 
 ## References
 

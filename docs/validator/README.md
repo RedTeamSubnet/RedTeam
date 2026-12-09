@@ -4,26 +4,10 @@ title: Validator
 
 # Validator
 
-**Validator node repository**: <https://github.com/RedTeamSubnet/validator>
+Validators run from the [RedTeam Subnet validator repository](https://github.com/RedTeamSubnet/validator). Its README has the installation steps, configuration examples and deployment scripts. This section explains what a validator does and what it needs.
 
-!!! danger "CRITICAL ANNOUNCEMENT: Mandatory Migration"
-    **Deadline: 25 Jan 2026:** You have one week to migrate your validator to the new repository.
-
-    All validators must switch to the **[Official Validator Repository](https://github.com/RedTeamSubnet/validator)**. Support for the old setup is ending. If you do not migrate within the one-week window, your validator will stop working and you will lose VTRUST.
-
-    **Action Required:**
-
-    1. Stop your current validator.
-    2. Follow the **[→ Installation Steps](https://github.com/RedTeamSubnet/validator/blob/main/README.md)** in the new repository immediately.
-
-Welcome to the RedTeam Subnet Validator documentation. This guide will help you understand what validators do and how to run one on the RedTeam network.
-
-!!! info "Main Validator Repository"
-    The official validator repository with complete setup instructions is available at
-
-    **[RedTeam Subnet Validator Repository →](https://github.com/RedTeamSubnet/validator)**
-    
-    This is the primary resource for running a validator node with all necessary documentation, configuration examples, and deployment scripts.
+!!! warning "Still on the old setup?"
+    Validator support moved to the [validator repository](https://github.com/RedTeamSubnet/validator); the old setup in this repository is no longer supported, and a validator left on it stops working and loses VTRUST. Stop your current validator and follow the [installation steps](https://github.com/RedTeamSubnet/validator/blob/main/README.md) in the new repository.
 
 ---
 
@@ -41,7 +25,7 @@ Validators are essential participants in the RedTeam Subnet that:
 Before you begin, ensure you have:
 
 - A registered Bittensor wallet with sufficient TAO staked
-- Validator wallet registered on the RedTeam subnet [Check [btcli instaructions](../manuals/bittensor/wallet/README.md)]
+- Validator wallet registered on the RedTeam subnet (see the [btcli instructions](../manuals/bittensor/wallet/README.md))
 - A system meeting the [minimum requirements](#minimum-system-requirements)
 - Basic knowledge of Docker or PM2 process management
 
