@@ -42,12 +42,22 @@
 /* ---------- Schemes ---------- */
 
 [data-md-color-scheme="slate"] {
+	/* On a #000 canvas nothing can sit "below" the page: the brand's sunken
+	   (#06060A) and elevated (#0A0A0B) wells measured 1.04-1.06:1 and the
+	   #1A1A22 hairline 1.2:1, so header, code, cards and callouts merged into
+	   one black sheet. One raised surface plus border-strong lines restore the
+	   edges while staying near-black. #101015 rather than anything lighter keeps
+	   crimson-500 syntax keywords above 4.5:1 (4.58) on code wells. */
+	--rt-surface: #101015;
+	--rt-nav-bg: var(--rt-surface);
+	--rt-nav-text: #D4D4DC;
+
 	--md-default-bg-color: var(--rt-canvas);
 	--md-default-bg-color--light: rgba(0, 0, 0, 0.72);
 	--md-default-fg-color: var(--rt-text-secondary);
 	--md-default-fg-color--light: var(--rt-text-secondary);
 	--md-default-fg-color--lighter: var(--rt-text-muted);
-	--md-default-fg-color--lightest: var(--rt-border-subtle);
+	--md-default-fg-color--lightest: var(--rt-border-strong);
 
 	--md-primary-fg-color: var(--rt-crimson-600);
 	--md-primary-fg-color--light: var(--rt-crimson-500);
@@ -61,9 +71,13 @@
 	--md-typeset-table-color: var(--rt-border-subtle);
 	--md-typeset-table-color--light: var(--rt-elevated);
 
-	--md-code-bg-color: var(--rt-sunken);
+	--md-code-bg-color: var(--rt-surface);
+	/* Opaque, so the copy-button bar masks code it overlaps instead of the
+	   theme's translucent blue-grey default. */
+	--md-code-bg-color--light: var(--rt-surface);
+	--md-code-bg-color--lighter: var(--rt-surface);
 	--md-code-fg-color: #D4D4DC;
-	--md-inline-code-bg: rgba(255, 255, 255, 0.06);
+	--md-inline-code-bg: rgba(255, 255, 255, 0.1);
 
 	--md-footer-bg-color: var(--rt-canvas);
 	--md-footer-bg-color--dark: var(--rt-canvas);
@@ -86,8 +100,8 @@
 	--md-code-hl-generic-color: var(--rt-text-secondary);
 	--md-code-hl-comment-color: #8A8A96;
 	--rt-link-hover: var(--rt-text-primary);
-	--rt-well: var(--rt-sunken);
-	--rt-hairline: var(--rt-border-subtle);
+	--rt-well: var(--rt-surface);
+	--rt-hairline: var(--rt-border-strong);
 }
 
 [data-md-color-scheme="default"] {
@@ -112,6 +126,8 @@
 	--md-typeset-table-color--light: var(--rt-paper-muted);
 
 	--md-code-bg-color: var(--rt-paper-muted);
+	--md-code-bg-color--light: var(--rt-paper-muted);
+	--md-code-bg-color--lighter: var(--rt-paper-muted);
 	--md-code-fg-color: var(--rt-ink);
 	--md-inline-code-bg: rgba(0, 0, 0, 0.06);
 
@@ -136,12 +152,18 @@
 	--rt-link-hover: var(--rt-ink);
 	--rt-well: var(--rt-paper-muted);
 	--rt-hairline: rgba(0, 0, 0, 0.08);
+	--rt-nav-bg: var(--md-default-bg-color);
+	--rt-nav-text: var(--rt-label);
 }
 
 /* ---------- Chrome ---------- */
 
+.md-header,
+.md-tabs {
+	background-color: var(--rt-nav-bg);
+}
+
 .md-header {
-	background-color: var(--md-default-bg-color);
 	box-shadow: 0 1px 0 var(--rt-hairline);
 	-webkit-backdrop-filter: none;
 	backdrop-filter: none;
@@ -174,10 +196,17 @@
 }
 
 .md-header__title {
-	font-size: 22px;
 	font-weight: 600;
 	letter-spacing: -0.025em;
 	color: var(--rt-heading);
+}
+
+/* Brand size only where the header has room: at 22px the site name is cut
+   to "RedTeam Subnet -..." on phones. */
+@media screen and (min-width: 45em) {
+	.md-header__title {
+		font-size: 22px;
+	}
 }
 
 .md-search__button {
@@ -202,12 +231,17 @@
 	border: 1px solid var(--rt-hairline);
 }
 
+/* Body face in the labels' own title case: 12px spaced mono caps were hard to
+   scan. The theme dims inactive tabs with opacity .7 on top of the grey; drop
+   that so the colour alone sets contrast. Weight stays constant across states
+   so the active tab does not shift its neighbours. */
 .md-tabs__link {
-	font-family: var(--md-code-font-family);
-	font-size: 12px;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
-	color: var(--md-default-fg-color--light);
+	font-family: var(--md-text-font-family);
+	font-size: 15px;
+	font-weight: 500;
+	letter-spacing: normal;
+	color: var(--rt-nav-text);
+	opacity: 1;
 }
 
 .md-tabs__link:hover,
@@ -219,14 +253,11 @@
 	box-shadow: inset 0 -2px 0 var(--md-primary-fg-color);
 }
 
-/* Mono caps eyebrow, only for the breadcrumb above the title (brand live
-   sample: "MINER DOCS · SUBMISSIONS"). */
+/* Breadcrumb in the body face and the nav labels' own case: the brand's
+   10px mono caps eyebrow was too small to read. */
 .md-path {
-	font-family: var(--md-code-font-family);
-	font-size: 10px;
+	font-size: 13px;
 	font-weight: 400;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
 	color: var(--rt-label);
 }
 
@@ -438,6 +469,16 @@ body {
 	background-color: var(--md-inline-code-bg);
 }
 
+/* Linked code puts the link colour on the code tint: 4.2:1 in both schemes.
+   Dark keeps the lighter 6% tint (4.62:1); light uses crimson-700 (6.34:1). */
+[data-md-color-scheme="slate"] .md-typeset a code {
+	background-color: rgba(255, 255, 255, 0.06);
+}
+
+[data-md-color-scheme="default"] .md-typeset a:not(:hover, :focus) code {
+	color: var(--rt-crimson-700);
+}
+
 .md-typeset pre > code {
 	font-size: 13px;
 	line-height: 1.65;
@@ -446,15 +487,27 @@ body {
 	border-radius: 8px;
 }
 
-/* Filename eyebrow from ```lang title="file" */
+/* The theme rests the copy icon at fg--lightest, which is the hairline colour
+   here (about 1.1:1) and leaves touch users, who get no hover, an invisible
+   control. fg--lighter keeps it quiet but above 3:1 in both schemes. */
+.md-code__button {
+	color: var(--md-default-fg-color--lighter);
+}
+
+/* fg--lighter (#5C5C68) is 2.9:1 on the dark code surface; reuse the dark
+   comment grey, 5.6:1. */
+[data-md-color-scheme="slate"] .md-code__button {
+	color: var(--md-code-hl-comment-color);
+}
+
+/* Filename eyebrow from ```lang title="file". No case transform: filenames
+   are case-sensitive and uppercasing showed them wrong. */
 .md-typeset .highlight span.filename {
 	display: block;
 	padding: 8px 16px;
 	font-family: var(--md-code-font-family);
-	font-size: 10px;
+	font-size: 12px;
 	font-weight: 400;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
 	color: var(--rt-label);
 	background-color: var(--rt-well);
 	border: 1px solid var(--rt-hairline);
@@ -475,9 +528,7 @@ body {
 	display: block;
 	padding: 8px 16px;
 	font-family: var(--md-code-font-family);
-	font-size: 10px;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
+	font-size: 12px;
 	color: var(--rt-label);
 	background-color: var(--rt-well);
 	border: 1px solid var(--rt-hairline);
@@ -506,11 +557,8 @@ body {
 
 /* Tags (rendered at the end of the article by Zensical). */
 .md-typeset .md-tag {
-	font-family: var(--md-code-font-family);
-	font-size: 10px;
-	font-weight: 400;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
+	font-size: 12px;
+	font-weight: 500;
 	color: var(--md-default-fg-color--light);
 	background-color: transparent;
 	border: 1px solid var(--rt-hairline);
@@ -518,7 +566,7 @@ body {
 }
 
 /* ---------- Callouts ---------- */
-/* 1px border in the signal colour, 6% tint, mono caps label, no icons.
+/* 1px border in the signal colour, 6% tint, bold label, no icons.
    `.md-content` lifts specificity above the theme's per-type rules
    (e.g. `.md-typeset .admonition.danger`) and its `[dir=ltr]` padding. */
 
@@ -536,14 +584,13 @@ body {
 	box-shadow: none;
 }
 
+/* Titles carry warnings ("Do not build from the root directory"), so they
+   are set at body size in the author's case, not 10px mono caps. */
 .md-content .md-typeset :is(.admonition-title, summary) {
 	margin: 0 0 6px;
 	padding: 0;
-	font-family: var(--md-code-font-family);
-	font-size: 10px;
-	font-weight: 400;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
+	font-size: 14px;
+	font-weight: 600;
 	color: var(--rt-signal);
 	background: none;
 	border: none;
@@ -581,6 +628,18 @@ body {
 	--rt-signal-tint: rgba(230, 57, 80, 0.06);
 }
 
+/* A 40% border vanishes on #000; 55% outlines the callout. The fill stays
+   at 6%: at 10% crimson links inside note callouts drop to 4.38:1. */
+[data-md-color-scheme="slate"] .md-content .md-typeset :is(.admonition, details) {
+	border-color: color-mix(in srgb, var(--rt-signal) 55%, transparent);
+}
+
+/* On tinted callouts crimson-600 links fall to 4.47:1 on paper (danger);
+   crimson-700 keeps 6.7:1 or better. */
+[data-md-color-scheme="default"] .md-typeset :is(.admonition, details) a:not(:hover, :focus) {
+	color: var(--rt-crimson-700);
+}
+
 /* Signal colours are tuned for ink; on paper the labels need ink text to
    reach 4.5:1, so the border alone carries the signal. */
 [data-md-color-scheme="default"] .md-typeset :is(.admonition-title, summary) {
@@ -597,12 +656,9 @@ body {
 }
 
 .md-typeset table:not([class]) th {
-	font-family: var(--md-code-font-family);
-	font-size: 10px;
-	font-weight: 400;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
-	color: var(--rt-label);
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--rt-heading);
 	border-bottom: 1px solid var(--rt-hairline);
 }
 
@@ -701,10 +757,8 @@ body {
 
 .md-typeset .rt-eyebrow {
 	margin: 0 0 16px;
-	font-family: var(--md-code-font-family);
-	font-size: 11px;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
+	font-size: 13px;
+	font-weight: 500;
 	color: var(--rt-label);
 }
 
@@ -751,7 +805,7 @@ body {
 .md-typeset .rt-path {
 	position: relative;
 	padding: 24px 28px;
-	background-color: var(--rt-elevated);
+	background-color: var(--rt-well);
 	border: 1px solid var(--rt-hairline);
 	border-radius: 12px;
 	transition: border-color 150ms;

@@ -10,6 +10,7 @@ extra_css:
   - assets/css/extra.css
 theme:
   name: material
+  custom_dir: overrides
   language: en
   # Fonts are loaded in extra.css with the brand's exact weights.
   font: false
