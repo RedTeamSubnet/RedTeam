@@ -3,7 +3,7 @@ title: "Miniconda - Python"
 tags: [conda, miniconda, python, pip, linux, macos, installation]
 ---
 
-# :simple-anaconda: Install Miniconda (Conda) and Python
+# Install Miniconda (Conda) and Python
 
 **Miniconda** is a runtime environment management tool that allows you to install and manage multiple isolated environments with different versions of Python and other packages.
 

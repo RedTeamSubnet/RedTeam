@@ -3,7 +3,7 @@ title: Submission Comparison
 tags: [comparison, concepts, scoring]
 ---
 
-# 🔍 Submission Comparison
+# Submission Comparison
 
 ## Overview
 
@@ -118,9 +118,9 @@ Three miners (A, B, and C) submit solutions for the same challenge at different 
 Imagine a challenge with an "Acceptable Score" of **0.7**:
 
 - **Miner A** gets a similarity score of **0.75** against another miner.
-    - **Result**: ❌ **Skipped** (Too similar).
+    - **Result**: **Skipped** (Too similar).
 - **Miner B** gets a similarity score of **0.65**.
-    - **Result**: ✅ **Scored** normally.
+    - **Result**: **Scored** normally.
 
 ---
 

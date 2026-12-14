@@ -55,6 +55,6 @@ Ensure your bot script follows the template structure and keeps the `run_bot()` 
 - [Testing Manual](./testing_manuals.md) - Local testing guidelines for bot scripts
 - [Building a Submission Commit](../../miner/workflow/3.build-and-publish.md) - General submission instructions
 
-## 📑 References
+## References
 
 - Docker - <https://docs.docker.com>

@@ -3,7 +3,7 @@ title: "Miner Lifecycle"
 tags: [lifecycle, submission, validation, scoring, incentives]
 ---
 
-# ♻️ Miner Lifecycle
+# Miner Lifecycle
 
 Miners on RedTeam move through a repeatable loop: prepare environment, build a submission, pass validation/comparison, get scored, and earn rewards until decay. Understanding this lifecycle helps you submit at the right time and avoid avoidable failures.
 

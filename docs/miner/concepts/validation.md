@@ -3,7 +3,7 @@ title: Validation
 tags: [validation, concepts]
 ---
 
-# ✅ Validation
+# Validation
 
 ## Overview
 
@@ -171,28 +171,28 @@ A submission must be **Valid** before it can even be scored. If it's Invalid, th
 
 ### Before Submitting
 
-1. ✅ **Run the linter locally** to catch style issues early
-2. ✅ **Run Ruff checks when required by the challenge** (using the provided `.ruff.toml`)
-3. ✅ **Test in the playground** to verify validation will pass
-4. ✅ **Remove all unnecessary code** - keep only what's required
-5. ✅ **Follow the challenge specs exactly** - don't add extras
-6. ✅ **Check for common issues** - unused functions, wrong file structure, missing files
+1. **Run the linter locally** to catch style issues early
+2. **Run Ruff checks when required by the challenge** (using the provided `.ruff.toml`)
+3. **Test in the playground** to verify validation will pass
+4. **Remove all unnecessary code** - keep only what's required
+5. **Follow the challenge specs exactly** - don't add extras
+6. **Check for common issues** - unused functions, wrong file structure, missing files
 
 ### During Development
 
-1. ✅ **Keep code clean and simple** - easier to understand and less likely to fail validation
-2. ✅ **Follow naming conventions** - use standard names for functions and variables
-3. ✅ **Comment your code** - helps validators understand your approach
-4. ✅ **Test frequently** - catch issues early before final submission
-5. ✅ **Read error messages carefully** - they tell you exactly what's wrong
+1. **Keep code clean and simple** - easier to understand and less likely to fail validation
+2. **Follow naming conventions** - use standard names for functions and variables
+3. **Comment your code** - helps validators understand your approach
+4. **Test frequently** - catch issues early before final submission
+5. **Read error messages carefully** - they tell you exactly what's wrong
 
 ### When You Get Invalid
 
-1. ✅ **Don't ignore it** - Invalid status means real problems exist
-2. ✅ **Review the output carefully** - the error messages are specific
-3. ✅ **Fix one issue at a time** - makes it easier to identify what was wrong
-4. ✅ **Test again before resubmitting** - verify your fixes work
-5. ✅ **Compare to the playground** - see if playground and your code match
+1. **Don't ignore it** - Invalid status means real problems exist
+2. **Review the output carefully** - the error messages are specific
+3. **Fix one issue at a time** - makes it easier to identify what was wrong
+4. **Test again before resubmitting** - verify your fixes work
+5. **Compare to the playground** - see if playground and your code match
 
 !!! info "Validation Helps You Win"
     The validation system isn't meant to punish miners - it's designed to ensure fair competition. When everyone's code is validated equally, your actual solution quality determines your success, not tricks or exploits.

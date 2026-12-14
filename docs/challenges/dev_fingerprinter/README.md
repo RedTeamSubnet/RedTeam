@@ -33,6 +33,6 @@ We maintain strict originality standards:
 
 For general instructions on how to build and push your submission, please refer to the [Building a Submission Commit](../../miner/workflow/3.build-and-publish.md) guide.
 
-## 📑 References
+## References
 
 - Docker - <https://docs.docker.com>

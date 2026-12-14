@@ -55,43 +55,43 @@ Use the `testing_manual.md` file in the challenge's `docs` folder to verify your
 
 ---
 
-## ✅ Submission Checklist
+## Submission Checklist
 
 Before submitting your challenge solution:
 
-1. **🧪 Run Tests First**
+1. **Run Tests First**
 
     - Follow `testing_manual.md` in the challenge's `docs` folder
 
-2. **🎯 Ensure Unique Code**
+2. **Ensure Unique Code**
 
     - Must differ substantially from your past work and others'
 
-3. **📝 One Commit per Challenge**
+3. **One Commit per Challenge**
 
     - No multiple commits for the same challenge simultaneously
 
-4. **💡 Make Meaningful Changes**
+4. **Make Meaningful Changes**
 
     - Improve logic, not just formatting
 
-5. **📊 Respect Similarity Limits**
+5. **Respect Similarity Limits**
 
     - Same miner: reject if ≥ **0.9**
     - Different miner: reject if ≥ **0.7**
 
-6. **⏰ Wait After Submit**
+6. **Wait After Submit**
 
     - Up to **48 hours** for scoring
 
-7. **💰 Check Emissions**
+7. **Check Emissions**
 
     - If accepted, wait for emissions to appear before resubmitting
 
-8. **⚙️ Reveal Interval (Optional)**
+8. **Reveal Interval (Optional)**
 
     - Adjust in `constants.py` (line 161), but respect the 48-hour window
 
-9. **📋 Review Guidelines**
+9. **Review Guidelines**
 
     - Check [submission rules](https://github.com/RedTeamSubnet/RedTeam#:~:text=Re%2Dsubmitting%20the%20same%20idea...) before pushing

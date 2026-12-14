@@ -50,7 +50,6 @@ docker compose up -d challenge-api
 
 - Visit <https://localhost:10001/docs>
 - Authenticate using provided authentication API that you put into the `.env` with `HFP_CHALLENGE_API_KEY` variable.
-    ![alt text](https://github.com/RedTeamSubnet/historical-fingerprinter-challenge/blob/08e3deea03d551a5d97b9f93c41b7b31a5c2ee01/docs/images/image.png?raw=true)
 - Test your detection files by running the `/score` endpoint
 - Check your score and justification by running the `/results` endpoint
 

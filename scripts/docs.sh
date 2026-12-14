@@ -8,8 +8,8 @@ _PROJECT_DIR="$(cd "${_SCRIPT_DIR}/.." >/dev/null 2>&1 && pwd)"
 cd "${_PROJECT_DIR}" || exit 2
 
 
-if ! command -v mkdocs >/dev/null 2>&1; then
-	echo "[ERROR]: Not found 'mkdocs' command, please install it first!" >&2
+if ! command -v zensical >/dev/null 2>&1; then
+	echo "[ERROR]: Not found 'zensical' command, please install it first!" >&2
 	exit 1
 fi
 
@@ -87,14 +87,13 @@ main()
 	local _major_minor_version
 	if [ "${_IS_BUILD}" == true ]; then
 		echo "[INFO]: Building documentation pages (HTML) into the 'site' directory..."
-		mkdocs build
+		zensical build --clean
 
 		# _major_minor_version="$(./scripts/get-version.sh | cut -d. -f1-2)"
 		# mike deploy -u "${_major_minor_version}" latest
 		# mike set-default latest
 	elif [ "${_IS_PUBLISH}" == true ]; then
 		echo "[INFO]: Publishing documentation pages to the GitHub Pages..."
-		# mkdocs gh-deploy --force
 
 		_major_minor_version="$(./scripts/get-version.sh | cut -d. -f1-2)"
 		mike deploy -p -u "${_major_minor_version}" latest
@@ -111,7 +110,7 @@ main()
 	else
 		echo "[INFO]: Starting documentation server..."
 		#shellcheck disable=SC2086
-		mkdocs serve -a 0.0.0.0:${DOCS_PORT:-8000} --livereload
+		zensical serve -a 0.0.0.0:${DOCS_PORT:-8000}
 		# mike serve -a 0.0.0.0:${DOCS_PORT:-8000}
 	fi
 	echo "[OK]: Done."

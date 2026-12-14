@@ -3,7 +3,7 @@ title: Commit Cooldown & Timing
 tags: [reveal, submission, limits, incentives]
 ---
 
-# 🕒 Commit Cooldown & Submission Timing
+# Commit Cooldown & Submission Timing
 
 ## Overview
 
@@ -43,7 +43,7 @@ After the cooldown ends, the [Comparison](comparison.md), [Validation](validatio
 
 ---
 
-## 🛠️ Troubleshooting Decryption Errors
+## Troubleshooting Decryption Errors
 
 ### Key-Ciphertext Mismatch
 
@@ -60,7 +60,7 @@ The RedTeam subnet uses a **Commit-and-Reveal** scheme:
     - **Check Logs**: Wait for: `Revealed commit: <hash>, <challenge_name>`.
     - **Check Dashboard**: Ensure status shows **Decrypted** or **Scored** before pushing an update to the same challenge.
 2. **Versioning Your Submissions**: Challenge names in `active_commit.yaml` (e.g., `ab_sniffer_v5`, `humanize_behaviour_v5`) are fixed and cannot be changed. To avoid corruption, do not overwrite the Docker hash in your configuration while a reveal is pending. Instead, version your Docker images/tags and only update the configuration after the previous submission is scored.
-    - **❌ Avoid**: Updating `active_commit.yaml` with a new hash for the same challenge before the 24-hour cooldown is complete.
+    - **Avoid**: Updating `active_commit.yaml` with a new hash for the same challenge before the 24-hour cooldown is complete.
 3. **Clean State (Emergency Only)**: If you accidentally corrupted your local state, you can clear the miner's persistence file to force a full re-submission.
     
     !!! warning "Reset Warning"
