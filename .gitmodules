@@ -1,3 +1,4 @@
 [submodule "src/challenges/bot_virus"]
 	path = src/challenges/bot_virus
 	url = ../bot-virus-challenge
+	update = none
