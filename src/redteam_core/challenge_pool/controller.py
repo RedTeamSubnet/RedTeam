@@ -326,7 +326,7 @@ class Controller:
             )
 
             miner_commit.comparison_logs[_unique_commit_key].append(comparison_log)
-            if _similarity_score > self.challenge_info["comparison_config"].get(
+            if _similarity_score >= self.challenge_info["comparison_config"].get(
                 "min_acceptable_score", 0.6
             ):
                 bt.logging.warning(
@@ -526,7 +526,7 @@ class Controller:
             if (
                 "similarity_score" in _comparison_logs
                 and _comparison_logs["similarity_score"]
-                > self.comparison_min_acceptable_score
+                >= self.comparison_min_acceptable_score
             ):
                 if (
                     ref_commit.miner_hotkey == miner_commit.miner_hotkey
