@@ -18,39 +18,35 @@ Reference project:
 - A web browser (for the browser check)
 - `curl` and `jq` (optional, for API checks)
 
-## 1. Get the task
+## 1. Know the agent list
 
-If you run the challenge API locally, check the current task. Otherwise, skip this step.
-
-```sh
-curl -s http://localhost:10001/task | jq
-```
-
-Use the agent list in the [v1 table](v1.md#submission-contract) and name each file
-`<agent_name>.js`.
+The agent list is fixed for v1. Take the names from the [v1 table](v1.md#files) and name each
+file `<agent_name>.js`. Every file must define `window.detect_<agent_name>`.
 
 ## 2. Put your files in place
 
-Create `src/commit/` in the miner commit example if it does not exist, then place the files there:
+Place the files in the `detections/` folder of the miner commit example. The example's `/solve`
+endpoint reads every top-level `*.js` file in that folder:
 
 ```text
-src/commit/claude-code.js
-src/commit/codex.js
+examples/miner_commit/detections/claude-code.js
+examples/miner_commit/detections/codex.js
 ...
-src/commit/browserbase.js
+examples/miner_commit/detections/browserbase.js
 ```
 
 Checklist:
 
-- [ ] Exactly 13 files, one per configured agent. No extra files, no subdirectories.
+- [ ] Exactly 13 files, one per configured agent. No extra files, no subfolders.
 - [ ] Every name matches `^[a-z0-9-]+\.js$`.
-- [ ] No file exceeds 500 lines.
+- [ ] No file exceeds 500 lines or 64 KiB.
+- [ ] No file contains `</script` or `<!--`.
 - [ ] Every file defines `window.detect_<agent_name>` with `-` replaced by `_`.
 
 ## 3. Check the syntax
 
 ```sh
-for f in src/commit/*.js; do node --check "$f" || echo "FAIL: $f"; done
+for f in detections/*.js; do node --check "$f" || echo "FAIL: $f"; done
 ```
 
 Fix every reported error. `node --check` only confirms that the file parses. It does not run it.
@@ -74,7 +70,7 @@ curl -s -X POST http://localhost:10002/solve \
 ```
 
 The output must list exactly the 13 agent files. The example service returns every file in
-`src/commit/` as it is, so it does not replace the platform's validation. Use the next step to
+`detections/` as it is, so it does not replace the platform's validation. Use the next steps to
 check the rules the platform enforces.
 
 ## 5. Check the detector contract in a browser
@@ -82,13 +78,12 @@ check the rules the platform enforces.
 This check loads each detector in a page and confirms that it is defined and returns a boolean.
 It does not reproduce the platform's agent sessions.
 
-1. Create a page that loads the detector file, sets the agent name list, and calls each detector:
+1. Create a page that loads the detector file and calls the detector:
 
    ```html
    <!doctype html>
    <script src="claude-code.js"></script>
    <script>
-     window.AGD_AGENT_NAMES = ["claude-code"];
      const fn = window["detect_claude_code"];
      console.log("defined:", typeof fn === "function");
      console.log("result:", fn());
@@ -96,21 +91,26 @@ It does not reproduce the platform's agent sessions.
    ```
 
 2. Open the page in a normal browser window and check the console. `defined` must be `true` and
-   `result` must be a boolean or a `Promise`.
-3. Open the page in a headless browser as well, and confirm your detector's result is what you
-   expect in each mode. Detectors must not call the network or depend on other files.
+   `result` must be a boolean or a `Promise`. Only a strict `true` counts as a detection.
+3. If the detector is async, confirm that it resolves to a boolean within 3 seconds.
+4. Open the page in a headless browser as well, and confirm your detector's result is what you
+   expect in each mode. Detectors must not make network requests or depend on other files.
 
 ## 6. Check that humans are not flagged
 
 Run every detector in a normal browser window, with no automation attached. Every detector must
-return `false`. A detector that fires on a human browser makes both human sessions fail, which
-scores the whole run `0.0`.
+return `false`. A detector that fires on a human browser fails that human session, and the whole
+run scores `0.0`.
 
 ## Common issues
 
 | Symptom | Cause and fix |
 | --- | --- |
 | `422` from `/score` mentioning missing or unknown files | The file set differs from the configured agent list. Rename or add files. |
-| `422` mentioning line count | A file has more than 500 lines. Trim it. |
+| `422` mentioning line count or size | A file has more than 500 lines or more than 64 KiB. Trim it. |
+| `422` mentioning markup | A file contains `</script` or `<!--`. Remove the text. |
+| `413` from `/score` | The request body is larger than 4 MiB. |
 | `detected` always `false` in results | The global name does not match `detect_<agent_name>` (check `-` becomes `_`). |
+| Detector fires for some agents but not others | The return value is not a strict `true` (for example `"true"` or `1`). Return a real boolean. |
+| Async detector always `false` | The promise did not resolve to `true` within 3 seconds. Shorten the wait. |
 | `401` from `/score` | `X-API-Key` missing or wrong. Use the key provided to you. |
