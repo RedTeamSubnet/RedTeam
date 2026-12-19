@@ -1,5 +1,42 @@
 # Changelog
 
+## 4.12.2 (2026-12-19)
+
+## Features
+- Update ag_detection challenge environment variables (@aliyuldashev)
+- Update Agent Detection documentation and improve clarity on submission process (@aliyuldashev)
+- Update ag_detection challenge image version and requirements (@aliyuldashev)
+- Add Agent Detection challenge with documentation and navigation updates (@aliyuldashev)
+- Add ag_detection challenge and update bot_virus incentive weight (@aliyuldashev)
+- Give the 404 page a way back (@Asadbek Otabekov)
+
+## Improvements
+- Enhance testing manual for Agent Detection with clearer instructions and structure (@aliyuldashev)
+- Match theredteam.io typography (@Asadbek Otabekov)
+- Apply RedTeam brand kit to docs UI (@Asadbek Otabekov)
+
+## Bug Fixes
+- Update bot_virus submodule URL to relative path (@Batkhuu Byambajav)
+- Nest release-note categories under their version (@Asadbek Otabekov)
+- Link contrast on code and callout tints; drop broken image (@Asadbek Otabekov)
+- Broken links in bot_virus challenge pages (@Asadbek Otabekov)
+
+## Other Changes
+- Update checkout steps to include fetch-depth and submodules settings (@aliyuldashev)
+- Update similarity score comparison to use inclusive threshold (@aliyuldashev)
+- Update ag_detection subproject reference and challenge image version (@aliyuldashev)
+- Update subproject commit reference (@aliyuldashev)
+- Update runner version to ubuntu-26.04 across all workflows (@Batkhuu Byambajav)
+- Update bot_virus submodule to latest commit (@Batkhuu Byambajav)
+- Restore generated release notes and their generator (@Asadbek Otabekov)
+- Keep documentation content unchanged (@Asadbek Otabekov)
+- Readable navigation and labels, visible dark-mode surfaces (@Asadbek Otabekov)
+- Keep changelog generators unchanged (@Asadbek Otabekov)
+- Correct challenge status and remove stale content (@Asadbek Otabekov)
+- Remove emoji from docs and release categories (@Asadbek Otabekov)
+- Add Asadbek Otabekov to authors (@Asadbek Otabekov)
+- Migrate from mkdocs-material to zensical (@Asadbek Otabekov)
+
 ## 4.12.1 (2026-12-08)
 
 ## Improvements
