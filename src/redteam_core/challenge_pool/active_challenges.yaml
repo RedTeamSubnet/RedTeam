@@ -48,7 +48,7 @@ ag_detection_v1:
   name: "ag_detection_v1"
   description: "Agent detection challenge"
   challenge_incentive_weight: 0.7
-  challenge_image: "redteamsubnet61/rest-agd-challenge:0.1.0"
+  challenge_image: "redteamsubnet61/rest-agd-challenge:1.0.0-261219"
   target: ag_detection.controller.AGDController
   challenge_manager: ag_detection.challenge_manager.AGDChallengeManager
   script_path_identifier: "commit_files"
