@@ -16,7 +16,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0  # Fetch full history for commit analysis
+          fetch-depth: 0
           submodules: false
 
       - name: Install dependencies
