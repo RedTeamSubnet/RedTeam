@@ -6,6 +6,11 @@ hide:
 
 # 📌 Release Notes
 
+## 4.12.3 (2026-12-19)
+
+## Other Changes
+- add update option for ag_detection submodule (@aliyuldashev)
+
 ## 4.12.2 (2026-12-19)
 
 ## Features
