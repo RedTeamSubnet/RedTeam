@@ -4,3 +4,4 @@
 [submodule "src/challenges/ag_detection"]
 	path = src/challenges/ag_detection
 	url = ../ag_detection_challenge.git
+	update = none
