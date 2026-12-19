@@ -70,6 +70,7 @@ ag_detection_v1:
     environment:
       ENV: "PRODUCTION"
       AGD_CHALLENGE_API_LOGS_DIR: "/var/log/rest-agd-challenge"
+      AGD_CHALLENGE_API_KEY: "${RT_CHALLENGE_API_KEY}"
       AGD_CHALLENGE_AGENT_BASE: "${AGD_CHALLENGE_AGENT_BASE}"
       AGD_CHALLENGE_AGENT_KEY: "${AGD_CHALLENGE_AGENT_KEY}"
       TS_AUTHKEY: "${TS_AUTHKEY}"
