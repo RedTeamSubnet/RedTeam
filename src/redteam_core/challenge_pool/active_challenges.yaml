@@ -77,7 +77,7 @@ ag_detection_v1:
       TS_HOSTNAME: "${TS_HOSTNAME}"
     volumes:
       - "${RT_CHALLENGE_LOGS_DIR}:/var/log/rest-agd-challenge"
-      - "${AGD_CHALLENGE_TS_DIR}:/opt/agd_agent"
+      - "${AGD_CHALLENGE_TS_DIR}:/var/lib/tailscale"
   miner_container_run_kwargs:
     cpu_count: 4
     mem_limit: "12g"
