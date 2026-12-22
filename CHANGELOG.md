@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.12.4 (2026-12-22)
+
+## Bug Fixes
+- update volume path for ag_detection_v1 challenge (@aliyuldashev)
+
 ## 4.12.3 (2026-12-19)
 
 ## Other Changes
