@@ -1,9 +1,9 @@
 nav:
   - README.md
   - Active Challenges:
-      - bot_virus: ./bot_virus
       - ag_detection: ./ag_detection
   - Inactive Challenges:
+      - bot_virus: ./bot_virus
       - bex_tracer: ./bex_tracer
       - ada_detection: ./ada_detection
       - ab_sniffer: ./ab_sniffer
