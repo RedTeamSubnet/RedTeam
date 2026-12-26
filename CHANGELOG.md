@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.12.5 (2026-12-26)
+
+## Bug Fixes
+- move bot_virus challenge to inactive challenges section (@aliyuldashev)
+
+## Other Changes
+- refactor: remove bot_virus challenge and update ag_detection submodule (@aliyuldashev)
+
 ## 4.12.4 (2026-12-22)
 
 ## Bug Fixes
